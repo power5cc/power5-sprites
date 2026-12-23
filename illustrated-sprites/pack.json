@@ -1,0 +1,5379 @@
+{
+ "name": "Illustrated Sprites",
+ "description": "410 illustrated pictures (characters, enemies, animals, nature, buildings, food, vehicles, tiles and more) and 131 animated sprite sheets of the characters, enemies, animals and effects. Transparent PNGs; sheets are one row of frames.",
+ "credit": "Illustrated Game Sprites",
+ "license": "MIT",
+ "files": {
+  "Animals/Bat.png": {
+   "about": "Bat, 64 × 48.",
+   "size": [
+    64,
+    48
+   ]
+  },
+  "Animals/Bear.png": {
+   "about": "Bear, 64 × 56.",
+   "size": [
+    64,
+    56
+   ]
+  },
+  "Animals/Cat.png": {
+   "about": "Cat, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Animals/Chicken.png": {
+   "about": "Chicken, 56 × 64.",
+   "size": [
+    56,
+    64
+   ]
+  },
+  "Animals/Cow.png": {
+   "about": "Cow, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Animals/Crow.png": {
+   "about": "Crow, 64 × 56.",
+   "size": [
+    64,
+    56
+   ]
+  },
+  "Animals/Deer.png": {
+   "about": "Deer, 60 × 64.",
+   "size": [
+    60,
+    64
+   ]
+  },
+  "Animals/Dog.png": {
+   "about": "Dog, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Animals/Duck.png": {
+   "about": "Duck, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Animals/Eagle.png": {
+   "about": "Eagle, 60 × 64.",
+   "size": [
+    60,
+    64
+   ]
+  },
+  "Animals/Fish.png": {
+   "about": "Fish, 64 × 36.",
+   "size": [
+    64,
+    36
+   ]
+  },
+  "Animals/Fox.png": {
+   "about": "Fox, 64 × 52.",
+   "size": [
+    64,
+    52
+   ]
+  },
+  "Animals/Frog.png": {
+   "about": "Frog, 64 × 48.",
+   "size": [
+    64,
+    48
+   ]
+  },
+  "Animals/Goat.png": {
+   "about": "Goat, 60 × 64.",
+   "size": [
+    60,
+    64
+   ]
+  },
+  "Animals/Goose.png": {
+   "about": "Goose, 60 × 64.",
+   "size": [
+    60,
+    64
+   ]
+  },
+  "Animals/Hedgehog.png": {
+   "about": "Hedgehog, 64 × 48.",
+   "size": [
+    64,
+    48
+   ]
+  },
+  "Animals/Horse.png": {
+   "about": "Horse, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Animals/Moose.png": {
+   "about": "Moose, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Animals/Mouse.png": {
+   "about": "Mouse, 64 × 48.",
+   "size": [
+    64,
+    48
+   ]
+  },
+  "Animals/Octopus.png": {
+   "about": "Octopus, 64 × 56.",
+   "size": [
+    64,
+    56
+   ]
+  },
+  "Animals/Owl.png": {
+   "about": "Owl, 56 × 64.",
+   "size": [
+    56,
+    64
+   ]
+  },
+  "Animals/Parrot.png": {
+   "about": "Parrot, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Animals/Pig.png": {
+   "about": "Pig, 64 × 48.",
+   "size": [
+    64,
+    48
+   ]
+  },
+  "Animals/Rabbit.png": {
+   "about": "Rabbit, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Animals/Rat.png": {
+   "about": "Rat, 64 × 44.",
+   "size": [
+    64,
+    44
+   ]
+  },
+  "Animals/Shark.png": {
+   "about": "Shark, 64 × 48.",
+   "size": [
+    64,
+    48
+   ]
+  },
+  "Animals/Sheep.png": {
+   "about": "Sheep, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Animals/Squirrel.png": {
+   "about": "Squirrel, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Animals/Turtle.png": {
+   "about": "Turtle, 64 × 44.",
+   "size": [
+    64,
+    44
+   ]
+  },
+  "Animals/Wolf.png": {
+   "about": "Wolf, 64 × 56.",
+   "size": [
+    64,
+    56
+   ]
+  },
+  "Animated Animals/Bat.png": {
+   "about": "Bat, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Bear.png": {
+   "about": "Bear, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Cat.png": {
+   "about": "Cat, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Chicken.png": {
+   "about": "Chicken, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Cow.png": {
+   "about": "Cow, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Crow.png": {
+   "about": "Crow, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Deer.png": {
+   "about": "Deer, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Dog.png": {
+   "about": "Dog, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Duck.png": {
+   "about": "Duck, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Eagle.png": {
+   "about": "Eagle, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Fish.png": {
+   "about": "Fish, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Fox.png": {
+   "about": "Fox, running cycle: 12 frames of 64 × 64 (run, 12 fps). It faces right.",
+   "size": [
+    768,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 12,
+    "animations": {
+     "run": {
+      "frames": "0-11",
+      "fps": 12
+     }
+    },
+    "play": "run"
+   }
+  },
+  "Animated Animals/Frog.png": {
+   "about": "Frog, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Goat.png": {
+   "about": "Goat, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Goose.png": {
+   "about": "Goose, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Hedgehog.png": {
+   "about": "Hedgehog, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Horse.png": {
+   "about": "Horse, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Moose.png": {
+   "about": "Moose, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Mouse.png": {
+   "about": "Mouse, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Octopus.png": {
+   "about": "Octopus, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Owl.png": {
+   "about": "Owl, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Parrot.png": {
+   "about": "Parrot, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Pig.png": {
+   "about": "Pig, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Rabbit.png": {
+   "about": "Rabbit, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Rat.png": {
+   "about": "Rat, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Shark.png": {
+   "about": "Shark, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Sheep.png": {
+   "about": "Sheep, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Squirrel.png": {
+   "about": "Squirrel, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Turtle.png": {
+   "about": "Turtle, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Animals/Wolf.png": {
+   "about": "Wolf, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Archer.png": {
+   "about": "Archer, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Astronaut.png": {
+   "about": "Astronaut, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Baker.png": {
+   "about": "Baker, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Bard.png": {
+   "about": "Bard, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Blacksmith.png": {
+   "about": "Blacksmith, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Captain.png": {
+   "about": "Captain, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Chef.png": {
+   "about": "Chef, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Cyborg.png": {
+   "about": "Cyborg, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Detective.png": {
+   "about": "Detective, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Doctor.png": {
+   "about": "Doctor, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Explorer.png": {
+   "about": "Explorer, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Farmer.png": {
+   "about": "Farmer, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Firefighter.png": {
+   "about": "Firefighter, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Jester.png": {
+   "about": "Jester, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/King.png": {
+   "about": "King, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Knight.png": {
+   "about": "Knight, walk cycle: 12 frames of 64 × 64 (walk, 12 fps). It faces right.",
+   "size": [
+    768,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 12,
+    "animations": {
+     "walk": {
+      "frames": "0-11",
+      "fps": 12
+     }
+    },
+    "play": "walk"
+   }
+  },
+  "Animated Characters/Mage Fire.png": {
+   "about": "Mage Fire, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Mage Ice.png": {
+   "about": "Mage Ice, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Mechanic.png": {
+   "about": "Mechanic, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Merchant.png": {
+   "about": "Merchant, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Miner.png": {
+   "about": "Miner, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Monk.png": {
+   "about": "Monk, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Ninja.png": {
+   "about": "Ninja, running cycle: 12 frames of 64 × 64 (run, 12 fps). It faces right.",
+   "size": [
+    768,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 12,
+    "animations": {
+     "run": {
+      "frames": "0-11",
+      "fps": 12
+     }
+    },
+    "play": "run"
+   }
+  },
+  "Animated Characters/Paladin.png": {
+   "about": "Paladin, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Pilot.png": {
+   "about": "Pilot, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Pirate.png": {
+   "about": "Pirate, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Prince.png": {
+   "about": "Prince, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Princess.png": {
+   "about": "Princess, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Punk.png": {
+   "about": "Punk, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Queen.png": {
+   "about": "Queen, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Ranger Desert.png": {
+   "about": "Ranger Desert, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Ranger.png": {
+   "about": "Ranger, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Robot.png": {
+   "about": "Robot, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Rogue.png": {
+   "about": "Rogue, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Sailor.png": {
+   "about": "Sailor, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Samurai.png": {
+   "about": "Samurai, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Scientist.png": {
+   "about": "Scientist, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Villager.png": {
+   "about": "Villager, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Witch.png": {
+   "about": "Witch, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Characters/Wizard.png": {
+   "about": "Wizard, casting a magic spell: 12 frames of 64 × 64 (cast, 12 fps, plays once). It faces right.",
+   "size": [
+    768,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 12,
+    "animations": {
+     "cast": {
+      "frames": "0-11",
+      "fps": 12,
+      "loop": false
+     }
+    },
+    "play": "cast"
+   }
+  },
+  "Animated Effects/Arrow Projectile.png": {
+   "about": "Arrow Projectile, animated: 4 frames of 64 × 64 (play, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Bloodless Hit.png": {
+   "about": "Bloodless Hit, animated: 4 frames of 64 × 64 (play, 8 fps, plays once).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8,
+      "loop": false
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Blue Flame.png": {
+   "about": "Blue Flame, animated: 4 frames of 64 × 64 (play, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Bullet.png": {
+   "about": "Bullet, animated: 4 frames of 64 × 64 (play, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Comet.png": {
+   "about": "Comet, animated: 4 frames of 64 × 64 (play, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Dust Puff.png": {
+   "about": "Dust Puff, animated: 4 frames of 64 × 64 (play, 8 fps, plays once).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8,
+      "loop": false
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Explosion.png": {
+   "about": "Explosion, expansion followed by dissipating sparks and smoke: 12 frames of 64 × 64 (play, 12 fps, plays once).",
+   "size": [
+    768,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 12,
+    "animations": {
+     "play": {
+      "frames": "0-11",
+      "fps": 12,
+      "loop": false
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Fireball.png": {
+   "about": "Fireball, looping flaming projectile: 12 frames of 64 × 64 (fly, 12 fps). It faces right.",
+   "size": [
+    768,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 12,
+    "animations": {
+     "fly": {
+      "frames": "0-11",
+      "fps": 12
+     }
+    },
+    "play": "fly"
+   }
+  },
+  "Animated Effects/Flame.png": {
+   "about": "Flame, animated: 4 frames of 64 × 64 (play, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Heal Aura.png": {
+   "about": "Heal Aura, animated: 4 frames of 64 × 64 (play, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Iceball.png": {
+   "about": "Iceball, animated: 4 frames of 64 × 64 (play, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Laser Blue.png": {
+   "about": "Laser Blue, animated: 4 frames of 64 × 64 (play, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Laser Red.png": {
+   "about": "Laser Red, animated: 4 frames of 64 × 64 (play, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Lightning.png": {
+   "about": "Lightning, animated: 4 frames of 64 × 64 (play, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Magic Burst.png": {
+   "about": "Magic Burst, expanding standalone magical burst and dissipating sparks: 12 frames of 64 × 64 (play, 12 fps, plays once).",
+   "size": [
+    768,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 12,
+    "animations": {
+     "play": {
+      "frames": "0-11",
+      "fps": 12,
+      "loop": false
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Meteor.png": {
+   "about": "Meteor, animated: 4 frames of 64 × 64 (play, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Poison Cloud.png": {
+   "about": "Poison Cloud, animated: 4 frames of 64 × 64 (play, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Shield Aura.png": {
+   "about": "Shield Aura, animated: 4 frames of 64 × 64 (play, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Shockwave.png": {
+   "about": "Shockwave, animated: 4 frames of 64 × 64 (play, 8 fps, plays once).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8,
+      "loop": false
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Slash.png": {
+   "about": "Slash, animated: 4 frames of 64 × 64 (play, 8 fps, plays once).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8,
+      "loop": false
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Smoke Puff.png": {
+   "about": "Smoke Puff, animated: 4 frames of 64 × 64 (play, 8 fps, plays once).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8,
+      "loop": false
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Sparkle.png": {
+   "about": "Sparkle, twinkle growing brighter then shrinking: 12 frames of 64 × 64 (fly, 12 fps, plays once).",
+   "size": [
+    768,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 12,
+    "animations": {
+     "fly": {
+      "frames": "0-11",
+      "fps": 12,
+      "loop": false
+     }
+    },
+    "play": "fly"
+   }
+  },
+  "Animated Effects/Teleport Swirl.png": {
+   "about": "Teleport Swirl, animated: 4 frames of 64 × 64 (play, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Water Splash.png": {
+   "about": "Water Splash, splash expanding upward then falling into droplets: 12 frames of 64 × 64 (play, 12 fps, plays once).",
+   "size": [
+    768,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 12,
+    "animations": {
+     "play": {
+      "frames": "0-11",
+      "fps": 12,
+      "loop": false
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Wind Gust.png": {
+   "about": "Wind Gust, animated: 4 frames of 64 × 64 (play, 8 fps, plays once).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "play": {
+      "frames": "0-3",
+      "fps": 8,
+      "loop": false
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Effects/Wizard Magic Cast Burst.png": {
+   "about": "Wizard Magic Cast Burst, expanding energetic magical blast then fading: 12 frames of 64 × 64 (play, 12 fps, plays once).",
+   "size": [
+    768,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 12,
+    "animations": {
+     "play": {
+      "frames": "0-11",
+      "fps": 12,
+      "loop": false
+     }
+    },
+    "play": "play"
+   }
+  },
+  "Animated Enemies/Alien Brute.png": {
+   "about": "Alien Brute, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Alien Invader.png": {
+   "about": "Alien Invader, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Bat Monster.png": {
+   "about": "Bat Monster, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Blue Slime.png": {
+   "about": "Blue Slime, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Cursed Mask.png": {
+   "about": "Cursed Mask, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Cyclops.png": {
+   "about": "Cyclops, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Dark Knight.png": {
+   "about": "Dark Knight, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Demon.png": {
+   "about": "Demon, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Dragon.png": {
+   "about": "Dragon, flying wingbeat cycle: 12 frames of 96 × 96 (fly, 12 fps). It faces right.",
+   "size": [
+    1152,
+    96
+   ],
+   "sprite": {
+    "frameWidth": 96,
+    "frameHeight": 96,
+    "frames": 12,
+    "animations": {
+     "fly": {
+      "frames": "0-11",
+      "fps": 12
+     }
+    },
+    "play": "fly"
+   }
+  },
+  "Animated Enemies/Drone.png": {
+   "about": "Drone, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Eye Monster.png": {
+   "about": "Eye Monster, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Fire Elemental.png": {
+   "about": "Fire Elemental, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Gargoyle.png": {
+   "about": "Gargoyle, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Ghost.png": {
+   "about": "Ghost, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Goblin.png": {
+   "about": "Goblin, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Green Slime.png": {
+   "about": "Green Slime, squash, leap, land and recover loop: 12 frames of 64 × 64 (hop, 12 fps).",
+   "size": [
+    768,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 12,
+    "animations": {
+     "hop": {
+      "frames": "0-11",
+      "fps": 12
+     }
+    },
+    "play": "hop"
+   }
+  },
+  "Animated Enemies/Ice Golem.png": {
+   "about": "Ice Golem, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Imp.png": {
+   "about": "Imp, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Mimic.png": {
+   "about": "Mimic, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Mummy.png": {
+   "about": "Mummy, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Mushroom Monster.png": {
+   "about": "Mushroom Monster, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Ogre.png": {
+   "about": "Ogre, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Orc.png": {
+   "about": "Orc, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Red Slime.png": {
+   "about": "Red Slime, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Robot Guard.png": {
+   "about": "Robot Guard, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Rock Golem.png": {
+   "about": "Rock Golem, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Shadow Beast.png": {
+   "about": "Shadow Beast, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Skeleton.png": {
+   "about": "Skeleton, walking cycle: 12 frames of 64 × 64 (walk, 12 fps). It faces right.",
+   "size": [
+    768,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 12,
+    "animations": {
+     "walk": {
+      "frames": "0-11",
+      "fps": 12
+     }
+    },
+    "play": "walk"
+   }
+  },
+  "Animated Enemies/Spider Monster.png": {
+   "about": "Spider Monster, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Troll.png": {
+   "about": "Troll, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Vampire.png": {
+   "about": "Vampire, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Water Elemental.png": {
+   "about": "Water Elemental, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Werewolf.png": {
+   "about": "Werewolf, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Wyvern.png": {
+   "about": "Wyvern, moving: 4 frames of 96 × 96 (move, 8 fps).",
+   "size": [
+    384,
+    96
+   ],
+   "sprite": {
+    "frameWidth": 96,
+    "frameHeight": 96,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Animated Enemies/Zombie.png": {
+   "about": "Zombie, moving: 4 frames of 64 × 64 (move, 8 fps).",
+   "size": [
+    256,
+    64
+   ],
+   "sprite": {
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "frames": 4,
+    "animations": {
+     "move": {
+      "frames": "0-3",
+      "fps": 8
+     }
+    },
+    "play": "move"
+   }
+  },
+  "Buildings/Arch.png": {
+   "about": "Arch, 88 × 96.",
+   "size": [
+    88,
+    96
+   ]
+  },
+  "Buildings/Bakery.png": {
+   "about": "Bakery, 96 × 88.",
+   "size": [
+    96,
+    88
+   ]
+  },
+  "Buildings/Barn.png": {
+   "about": "Barn, 96 × 88.",
+   "size": [
+    96,
+    88
+   ]
+  },
+  "Buildings/Blacksmith Shop.png": {
+   "about": "Blacksmith Shop, 96 × 92.",
+   "size": [
+    96,
+    92
+   ]
+  },
+  "Buildings/Brick House.png": {
+   "about": "Brick House, 96 × 96.",
+   "size": [
+    96,
+    96
+   ]
+  },
+  "Buildings/Bridge.png": {
+   "about": "Bridge, 96 × 68.",
+   "size": [
+    96,
+    68
+   ]
+  },
+  "Buildings/Cabin.png": {
+   "about": "Cabin, 96 × 92.",
+   "size": [
+    96,
+    92
+   ]
+  },
+  "Buildings/Castle Tower.png": {
+   "about": "Castle Tower, 60 × 96.",
+   "size": [
+    60,
+    96
+   ]
+  },
+  "Buildings/Castle.png": {
+   "about": "Castle, 96 × 96.",
+   "size": [
+    96,
+    96
+   ]
+  },
+  "Buildings/Cottage.png": {
+   "about": "Cottage, 96 × 92.",
+   "size": [
+    96,
+    92
+   ]
+  },
+  "Buildings/Door.png": {
+   "about": "Door, 84 × 96.",
+   "size": [
+    84,
+    96
+   ]
+  },
+  "Buildings/Greenhouse.png": {
+   "about": "Greenhouse, 96 × 96.",
+   "size": [
+    96,
+    96
+   ]
+  },
+  "Buildings/Igloo.png": {
+   "about": "Igloo, 96 × 76.",
+   "size": [
+    96,
+    76
+   ]
+  },
+  "Buildings/Library.png": {
+   "about": "Library, 92 × 96.",
+   "size": [
+    92,
+    96
+   ]
+  },
+  "Buildings/Lighthouse.png": {
+   "about": "Lighthouse, 64 × 96.",
+   "size": [
+    64,
+    96
+   ]
+  },
+  "Buildings/Rope Bridge.png": {
+   "about": "Rope Bridge, 96 × 68.",
+   "size": [
+    96,
+    68
+   ]
+  },
+  "Buildings/Ruins.png": {
+   "about": "Ruins, 96 × 88.",
+   "size": [
+    96,
+    88
+   ]
+  },
+  "Buildings/Shop.png": {
+   "about": "Shop, 96 × 92.",
+   "size": [
+    96,
+    92
+   ]
+  },
+  "Buildings/Stable.png": {
+   "about": "Stable, 96 × 76.",
+   "size": [
+    96,
+    76
+   ]
+  },
+  "Buildings/Stone Gate.png": {
+   "about": "Stone Gate, 96 × 80.",
+   "size": [
+    96,
+    80
+   ]
+  },
+  "Buildings/Stone House.png": {
+   "about": "Stone House, 96 × 96.",
+   "size": [
+    96,
+    96
+   ]
+  },
+  "Buildings/Tavern.png": {
+   "about": "Tavern, 96 × 96.",
+   "size": [
+    96,
+    96
+   ]
+  },
+  "Buildings/Temple.png": {
+   "about": "Temple, 92 × 96.",
+   "size": [
+    92,
+    96
+   ]
+  },
+  "Buildings/Tent.png": {
+   "about": "Tent, 96 × 80.",
+   "size": [
+    96,
+    80
+   ]
+  },
+  "Buildings/Tipi.png": {
+   "about": "Tipi, 96 × 96.",
+   "size": [
+    96,
+    96
+   ]
+  },
+  "Buildings/Watchtower.png": {
+   "about": "Watchtower, 56 × 96.",
+   "size": [
+    56,
+    96
+   ]
+  },
+  "Buildings/Watermill.png": {
+   "about": "Watermill, 96 × 96.",
+   "size": [
+    96,
+    96
+   ]
+  },
+  "Buildings/Well.png": {
+   "about": "Well, 84 × 96.",
+   "size": [
+    84,
+    96
+   ]
+  },
+  "Buildings/Windmill.png": {
+   "about": "Windmill, 76 × 96.",
+   "size": [
+    76,
+    96
+   ]
+  },
+  "Buildings/Wooden Gate.png": {
+   "about": "Wooden Gate, 96 × 84.",
+   "size": [
+    96,
+    84
+   ]
+  },
+  "Characters/Archer.png": {
+   "about": "Archer, 48 × 64.",
+   "size": [
+    48,
+    64
+   ]
+  },
+  "Characters/Astronaut.png": {
+   "about": "Astronaut, 36 × 64.",
+   "size": [
+    36,
+    64
+   ]
+  },
+  "Characters/Baker.png": {
+   "about": "Baker, 32 × 64.",
+   "size": [
+    32,
+    64
+   ]
+  },
+  "Characters/Bard.png": {
+   "about": "Bard, 44 × 64.",
+   "size": [
+    44,
+    64
+   ]
+  },
+  "Characters/Blacksmith.png": {
+   "about": "Blacksmith, 44 × 64.",
+   "size": [
+    44,
+    64
+   ]
+  },
+  "Characters/Captain.png": {
+   "about": "Captain, 44 × 64.",
+   "size": [
+    44,
+    64
+   ]
+  },
+  "Characters/Chef.png": {
+   "about": "Chef, 44 × 64.",
+   "size": [
+    44,
+    64
+   ]
+  },
+  "Characters/Cyborg.png": {
+   "about": "Cyborg, 32 × 64.",
+   "size": [
+    32,
+    64
+   ]
+  },
+  "Characters/Detective.png": {
+   "about": "Detective, 40 × 64.",
+   "size": [
+    40,
+    64
+   ]
+  },
+  "Characters/Doctor.png": {
+   "about": "Doctor, 32 × 64.",
+   "size": [
+    32,
+    64
+   ]
+  },
+  "Characters/Explorer.png": {
+   "about": "Explorer, 32 × 64.",
+   "size": [
+    32,
+    64
+   ]
+  },
+  "Characters/Farmer.png": {
+   "about": "Farmer, 40 × 64.",
+   "size": [
+    40,
+    64
+   ]
+  },
+  "Characters/Firefighter.png": {
+   "about": "Firefighter, 40 × 64.",
+   "size": [
+    40,
+    64
+   ]
+  },
+  "Characters/Jester.png": {
+   "about": "Jester, 48 × 64.",
+   "size": [
+    48,
+    64
+   ]
+  },
+  "Characters/King.png": {
+   "about": "King, 56 × 64.",
+   "size": [
+    56,
+    64
+   ]
+  },
+  "Characters/Knight.png": {
+   "about": "Knight, 48 × 64.",
+   "size": [
+    48,
+    64
+   ]
+  },
+  "Characters/Mage Fire.png": {
+   "about": "Mage Fire, 52 × 64.",
+   "size": [
+    52,
+    64
+   ]
+  },
+  "Characters/Mage Ice.png": {
+   "about": "Mage Ice, 52 × 64.",
+   "size": [
+    52,
+    64
+   ]
+  },
+  "Characters/Mechanic.png": {
+   "about": "Mechanic, 36 × 64.",
+   "size": [
+    36,
+    64
+   ]
+  },
+  "Characters/Merchant.png": {
+   "about": "Merchant, 48 × 64.",
+   "size": [
+    48,
+    64
+   ]
+  },
+  "Characters/Miner.png": {
+   "about": "Miner, 40 × 64.",
+   "size": [
+    40,
+    64
+   ]
+  },
+  "Characters/Monk.png": {
+   "about": "Monk, 32 × 64.",
+   "size": [
+    32,
+    64
+   ]
+  },
+  "Characters/Ninja.png": {
+   "about": "Ninja, 44 × 64.",
+   "size": [
+    44,
+    64
+   ]
+  },
+  "Characters/Paladin.png": {
+   "about": "Paladin, 44 × 64.",
+   "size": [
+    44,
+    64
+   ]
+  },
+  "Characters/Pilot.png": {
+   "about": "Pilot, 36 × 64.",
+   "size": [
+    36,
+    64
+   ]
+  },
+  "Characters/Pirate.png": {
+   "about": "Pirate, 44 × 64.",
+   "size": [
+    44,
+    64
+   ]
+  },
+  "Characters/Prince.png": {
+   "about": "Prince, 40 × 64.",
+   "size": [
+    40,
+    64
+   ]
+  },
+  "Characters/Princess.png": {
+   "about": "Princess, 48 × 64.",
+   "size": [
+    48,
+    64
+   ]
+  },
+  "Characters/Punk.png": {
+   "about": "Punk, 36 × 64.",
+   "size": [
+    36,
+    64
+   ]
+  },
+  "Characters/Queen.png": {
+   "about": "Queen, 52 × 64.",
+   "size": [
+    52,
+    64
+   ]
+  },
+  "Characters/Ranger Desert.png": {
+   "about": "Ranger Desert, 52 × 64.",
+   "size": [
+    52,
+    64
+   ]
+  },
+  "Characters/Ranger.png": {
+   "about": "Ranger, 44 × 64.",
+   "size": [
+    44,
+    64
+   ]
+  },
+  "Characters/Robot.png": {
+   "about": "Robot, 36 × 64.",
+   "size": [
+    36,
+    64
+   ]
+  },
+  "Characters/Rogue.png": {
+   "about": "Rogue, 40 × 64.",
+   "size": [
+    40,
+    64
+   ]
+  },
+  "Characters/Sailor.png": {
+   "about": "Sailor, 32 × 64.",
+   "size": [
+    32,
+    64
+   ]
+  },
+  "Characters/Samurai.png": {
+   "about": "Samurai, 44 × 64.",
+   "size": [
+    44,
+    64
+   ]
+  },
+  "Characters/Scientist.png": {
+   "about": "Scientist, 32 × 64.",
+   "size": [
+    32,
+    64
+   ]
+  },
+  "Characters/Villager.png": {
+   "about": "Villager, 28 × 64.",
+   "size": [
+    28,
+    64
+   ]
+  },
+  "Characters/Witch.png": {
+   "about": "Witch, 44 × 64.",
+   "size": [
+    44,
+    64
+   ]
+  },
+  "Characters/Wizard.png": {
+   "about": "Wizard, 48 × 64.",
+   "size": [
+    48,
+    64
+   ]
+  },
+  "Collectibles/Amethyst.png": {
+   "about": "Amethyst, 32 × 40.",
+   "size": [
+    32,
+    40
+   ]
+  },
+  "Collectibles/Battery.png": {
+   "about": "Battery, 24 × 40.",
+   "size": [
+    24,
+    40
+   ]
+  },
+  "Collectibles/Blue Heart.png": {
+   "about": "Blue Heart, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Collectibles/Copper Coin.png": {
+   "about": "Copper Coin, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Collectibles/Diamond.png": {
+   "about": "Diamond, 40 × 32.",
+   "size": [
+    40,
+    32
+   ]
+  },
+  "Collectibles/Elixir.png": {
+   "about": "Elixir, 32 × 40.",
+   "size": [
+    32,
+    40
+   ]
+  },
+  "Collectibles/Emerald.png": {
+   "about": "Emerald, 36 × 40.",
+   "size": [
+    36,
+    40
+   ]
+  },
+  "Collectibles/Energy Orb.png": {
+   "about": "Energy Orb, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Collectibles/Gift.png": {
+   "about": "Gift, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Collectibles/Gold Coin.png": {
+   "about": "Gold Coin, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Collectibles/Golden Key.png": {
+   "about": "Golden Key, 36 × 40.",
+   "size": [
+    36,
+    40
+   ]
+  },
+  "Collectibles/Health Potion.png": {
+   "about": "Health Potion, 32 × 40.",
+   "size": [
+    32,
+    40
+   ]
+  },
+  "Collectibles/Heart.png": {
+   "about": "Heart, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Collectibles/Hourglass.png": {
+   "about": "Hourglass, 28 × 40.",
+   "size": [
+    28,
+    40
+   ]
+  },
+  "Collectibles/Key.png": {
+   "about": "Key, 36 × 40.",
+   "size": [
+    36,
+    40
+   ]
+  },
+  "Collectibles/Lightning Boost.png": {
+   "about": "Lightning Boost, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Collectibles/Magnet.png": {
+   "about": "Magnet, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Collectibles/Mana Potion.png": {
+   "about": "Mana Potion, 32 × 40.",
+   "size": [
+    32,
+    40
+   ]
+  },
+  "Collectibles/Medal.png": {
+   "about": "Medal, 28 × 40.",
+   "size": [
+    28,
+    40
+   ]
+  },
+  "Collectibles/Pearl.png": {
+   "about": "Pearl, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Collectibles/Poison Potion.png": {
+   "about": "Poison Potion, 28 × 40.",
+   "size": [
+    28,
+    40
+   ]
+  },
+  "Collectibles/Ruby.png": {
+   "about": "Ruby, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Collectibles/Sapphire.png": {
+   "about": "Sapphire, 36 × 40.",
+   "size": [
+    36,
+    40
+   ]
+  },
+  "Collectibles/Scroll.png": {
+   "about": "Scroll, 40 × 32.",
+   "size": [
+    40,
+    32
+   ]
+  },
+  "Collectibles/Silver Coin.png": {
+   "about": "Silver Coin, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Collectibles/Silver Key.png": {
+   "about": "Silver Key, 32 × 40.",
+   "size": [
+    32,
+    40
+   ]
+  },
+  "Collectibles/Spellbook.png": {
+   "about": "Spellbook, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Collectibles/Star.png": {
+   "about": "Star, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Collectibles/Treasure Crown.png": {
+   "about": "Treasure Crown, 40 × 32.",
+   "size": [
+    40,
+    32
+   ]
+  },
+  "Collectibles/Trophy.png": {
+   "about": "Trophy, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Effects/Arrow Projectile.png": {
+   "about": "Arrow Projectile, 64 × 28.",
+   "size": [
+    64,
+    28
+   ]
+  },
+  "Effects/Bloodless Hit.png": {
+   "about": "Bloodless Hit, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Effects/Blue Flame.png": {
+   "about": "Blue Flame, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Effects/Bullet.png": {
+   "about": "Bullet, 64 × 32.",
+   "size": [
+    64,
+    32
+   ]
+  },
+  "Effects/Comet.png": {
+   "about": "Comet, 64 × 52.",
+   "size": [
+    64,
+    52
+   ]
+  },
+  "Effects/Dust Puff.png": {
+   "about": "Dust Puff, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Effects/Explosion.png": {
+   "about": "Explosion, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Effects/Fireball.png": {
+   "about": "Fireball, 64 × 56.",
+   "size": [
+    64,
+    56
+   ]
+  },
+  "Effects/Flame.png": {
+   "about": "Flame, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Effects/Heal Aura.png": {
+   "about": "Heal Aura, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Effects/Iceball.png": {
+   "about": "Iceball, 64 × 56.",
+   "size": [
+    64,
+    56
+   ]
+  },
+  "Effects/Laser Blue.png": {
+   "about": "Laser Blue, 64 × 36.",
+   "size": [
+    64,
+    36
+   ]
+  },
+  "Effects/Laser Red.png": {
+   "about": "Laser Red, 64 × 36.",
+   "size": [
+    64,
+    36
+   ]
+  },
+  "Effects/Lightning.png": {
+   "about": "Lightning, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Effects/Magic Burst.png": {
+   "about": "Magic Burst, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Effects/Meteor.png": {
+   "about": "Meteor, 64 × 56.",
+   "size": [
+    64,
+    56
+   ]
+  },
+  "Effects/Poison Cloud.png": {
+   "about": "Poison Cloud, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Effects/Shield Aura.png": {
+   "about": "Shield Aura, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Effects/Shockwave.png": {
+   "about": "Shockwave, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Effects/Slash.png": {
+   "about": "Slash, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Effects/Smoke Puff.png": {
+   "about": "Smoke Puff, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Effects/Sparkle.png": {
+   "about": "Sparkle, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Effects/Teleport Swirl.png": {
+   "about": "Teleport Swirl, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Effects/Water Splash.png": {
+   "about": "Water Splash, 64 × 56.",
+   "size": [
+    64,
+    56
+   ]
+  },
+  "Effects/Wind Gust.png": {
+   "about": "Wind Gust, 64 × 52.",
+   "size": [
+    64,
+    52
+   ]
+  },
+  "Enemies/Alien Brute.png": {
+   "about": "Alien Brute, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Enemies/Alien Invader.png": {
+   "about": "Alien Invader, 60 × 64.",
+   "size": [
+    60,
+    64
+   ]
+  },
+  "Enemies/Bat Monster.png": {
+   "about": "Bat Monster, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Enemies/Blue Slime.png": {
+   "about": "Blue Slime, 64 × 44.",
+   "size": [
+    64,
+    44
+   ]
+  },
+  "Enemies/Cursed Mask.png": {
+   "about": "Cursed Mask, 60 × 64.",
+   "size": [
+    60,
+    64
+   ]
+  },
+  "Enemies/Cyclops.png": {
+   "about": "Cyclops, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Enemies/Dark Knight.png": {
+   "about": "Dark Knight, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Enemies/Demon.png": {
+   "about": "Demon, 60 × 64.",
+   "size": [
+    60,
+    64
+   ]
+  },
+  "Enemies/Dragon.png": {
+   "about": "Dragon, 96 × 96.",
+   "size": [
+    96,
+    96
+   ]
+  },
+  "Enemies/Drone.png": {
+   "about": "Drone, 64 × 44.",
+   "size": [
+    64,
+    44
+   ]
+  },
+  "Enemies/Eye Monster.png": {
+   "about": "Eye Monster, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Enemies/Fire Elemental.png": {
+   "about": "Fire Elemental, 60 × 64.",
+   "size": [
+    60,
+    64
+   ]
+  },
+  "Enemies/Gargoyle.png": {
+   "about": "Gargoyle, 60 × 64.",
+   "size": [
+    60,
+    64
+   ]
+  },
+  "Enemies/Ghost.png": {
+   "about": "Ghost, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Enemies/Goblin.png": {
+   "about": "Goblin, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Enemies/Green Slime.png": {
+   "about": "Green Slime, 64 × 44.",
+   "size": [
+    64,
+    44
+   ]
+  },
+  "Enemies/Ice Golem.png": {
+   "about": "Ice Golem, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Enemies/Imp.png": {
+   "about": "Imp, 56 × 64.",
+   "size": [
+    56,
+    64
+   ]
+  },
+  "Enemies/Mimic.png": {
+   "about": "Mimic, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Enemies/Mummy.png": {
+   "about": "Mummy, 60 × 64.",
+   "size": [
+    60,
+    64
+   ]
+  },
+  "Enemies/Mushroom Monster.png": {
+   "about": "Mushroom Monster, 60 × 64.",
+   "size": [
+    60,
+    64
+   ]
+  },
+  "Enemies/Ogre.png": {
+   "about": "Ogre, 60 × 64.",
+   "size": [
+    60,
+    64
+   ]
+  },
+  "Enemies/Orc.png": {
+   "about": "Orc, 60 × 64.",
+   "size": [
+    60,
+    64
+   ]
+  },
+  "Enemies/Red Slime.png": {
+   "about": "Red Slime, 64 × 44.",
+   "size": [
+    64,
+    44
+   ]
+  },
+  "Enemies/Robot Guard.png": {
+   "about": "Robot Guard, 52 × 64.",
+   "size": [
+    52,
+    64
+   ]
+  },
+  "Enemies/Rock Golem.png": {
+   "about": "Rock Golem, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Enemies/Shadow Beast.png": {
+   "about": "Shadow Beast, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Enemies/Skeleton.png": {
+   "about": "Skeleton, 52 × 64.",
+   "size": [
+    52,
+    64
+   ]
+  },
+  "Enemies/Spider Monster.png": {
+   "about": "Spider Monster, 64 × 56.",
+   "size": [
+    64,
+    56
+   ]
+  },
+  "Enemies/Troll.png": {
+   "about": "Troll, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Enemies/Vampire.png": {
+   "about": "Vampire, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Enemies/Water Elemental.png": {
+   "about": "Water Elemental, 60 × 64.",
+   "size": [
+    60,
+    64
+   ]
+  },
+  "Enemies/Werewolf.png": {
+   "about": "Werewolf, 56 × 64.",
+   "size": [
+    56,
+    64
+   ]
+  },
+  "Enemies/Wyvern.png": {
+   "about": "Wyvern, 96 × 96.",
+   "size": [
+    96,
+    96
+   ]
+  },
+  "Enemies/Zombie.png": {
+   "about": "Zombie, 56 × 64.",
+   "size": [
+    56,
+    64
+   ]
+  },
+  "Food/Apple.png": {
+   "about": "Apple, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Food/Banana.png": {
+   "about": "Banana, 40 × 36.",
+   "size": [
+    40,
+    36
+   ]
+  },
+  "Food/Bread.png": {
+   "about": "Bread, 40 × 32.",
+   "size": [
+    40,
+    32
+   ]
+  },
+  "Food/Broccoli.png": {
+   "about": "Broccoli, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Food/Burger.png": {
+   "about": "Burger, 40 × 36.",
+   "size": [
+    40,
+    36
+   ]
+  },
+  "Food/Carrot.png": {
+   "about": "Carrot, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Food/Cheese.png": {
+   "about": "Cheese, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Food/Cherry.png": {
+   "about": "Cherry, 32 × 40.",
+   "size": [
+    32,
+    40
+   ]
+  },
+  "Food/Coffee.png": {
+   "about": "Coffee, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Food/Corn.png": {
+   "about": "Corn, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Food/Cupcake.png": {
+   "about": "Cupcake, 32 × 40.",
+   "size": [
+    32,
+    40
+   ]
+  },
+  "Food/Grapes.png": {
+   "about": "Grapes, 36 × 40.",
+   "size": [
+    36,
+    40
+   ]
+  },
+  "Food/Lemon.png": {
+   "about": "Lemon, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Food/Lime.png": {
+   "about": "Lime, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Food/Mushroom.png": {
+   "about": "Mushroom, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Food/Orange.png": {
+   "about": "Orange, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Food/Peach.png": {
+   "about": "Peach, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Food/Pear.png": {
+   "about": "Pear, 32 × 40.",
+   "size": [
+    32,
+    40
+   ]
+  },
+  "Food/Pineapple.png": {
+   "about": "Pineapple, 28 × 40.",
+   "size": [
+    28,
+    40
+   ]
+  },
+  "Food/Pizza.png": {
+   "about": "Pizza, 40 × 36.",
+   "size": [
+    40,
+    36
+   ]
+  },
+  "Food/Pumpkin.png": {
+   "about": "Pumpkin, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Food/Strawberry.png": {
+   "about": "Strawberry, 36 × 40.",
+   "size": [
+    36,
+    40
+   ]
+  },
+  "Food/Sushi.png": {
+   "about": "Sushi, 40 × 36.",
+   "size": [
+    40,
+    36
+   ]
+  },
+  "Food/Tomato.png": {
+   "about": "Tomato, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Food/Watermelon.png": {
+   "about": "Watermelon, 40 × 40.",
+   "size": [
+    40,
+    40
+   ]
+  },
+  "Interactive/Barrel.png": {
+   "about": "Barrel, 52 × 64.",
+   "size": [
+    52,
+    64
+   ]
+  },
+  "Interactive/Button Green.png": {
+   "about": "Button Green, 64 × 52.",
+   "size": [
+    64,
+    52
+   ]
+  },
+  "Interactive/Button Red.png": {
+   "about": "Button Red, 64 × 52.",
+   "size": [
+    64,
+    52
+   ]
+  },
+  "Interactive/Cage.png": {
+   "about": "Cage, 56 × 64.",
+   "size": [
+    56,
+    64
+   ]
+  },
+  "Interactive/Campfire.png": {
+   "about": "Campfire, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Interactive/Crate.png": {
+   "about": "Crate, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Interactive/Explosive Barrel.png": {
+   "about": "Explosive Barrel, 52 × 64.",
+   "size": [
+    52,
+    64
+   ]
+  },
+  "Interactive/Fence.png": {
+   "about": "Fence, 64 × 52.",
+   "size": [
+    64,
+    52
+   ]
+  },
+  "Interactive/Gate.png": {
+   "about": "Gate, 64 × 56.",
+   "size": [
+    64,
+    56
+   ]
+  },
+  "Interactive/Golden Chest.png": {
+   "about": "Golden Chest, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Interactive/Lever.png": {
+   "about": "Lever, 52 × 64.",
+   "size": [
+    52,
+    64
+   ]
+  },
+  "Interactive/Lock.png": {
+   "about": "Lock, 52 × 64.",
+   "size": [
+    52,
+    64
+   ]
+  },
+  "Interactive/Mailbox.png": {
+   "about": "Mailbox, 44 × 64.",
+   "size": [
+    44,
+    64
+   ]
+  },
+  "Interactive/Metal Crate.png": {
+   "about": "Metal Crate, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Interactive/Portal Blue.png": {
+   "about": "Portal Blue, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Interactive/Portal Purple.png": {
+   "about": "Portal Purple, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Interactive/Pressure Plate.png": {
+   "about": "Pressure Plate, 64 × 44.",
+   "size": [
+    64,
+    44
+   ]
+  },
+  "Interactive/Signpost.png": {
+   "about": "Signpost, 48 × 64.",
+   "size": [
+    48,
+    64
+   ]
+  },
+  "Interactive/Spring.png": {
+   "about": "Spring, 48 × 64.",
+   "size": [
+    48,
+    64
+   ]
+  },
+  "Interactive/Teleporter.png": {
+   "about": "Teleporter, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Interactive/Torch.png": {
+   "about": "Torch, 32 × 64.",
+   "size": [
+    32,
+    64
+   ]
+  },
+  "Interactive/Urn.png": {
+   "about": "Urn, 48 × 64.",
+   "size": [
+    48,
+    64
+   ]
+  },
+  "Interactive/Vase.png": {
+   "about": "Vase, 44 × 64.",
+   "size": [
+    44,
+    64
+   ]
+  },
+  "Interactive/Warning Sign.png": {
+   "about": "Warning Sign, 40 × 64.",
+   "size": [
+    40,
+    64
+   ]
+  },
+  "Interactive/Wooden Chest.png": {
+   "about": "Wooden Chest, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Nature/Autumn Tree.png": {
+   "about": "Autumn Tree, 96 × 96.",
+   "size": [
+    96,
+    96
+   ]
+  },
+  "Nature/Bamboo.png": {
+   "about": "Bamboo, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Nature/Berry Bush.png": {
+   "about": "Berry Bush, 64 × 52.",
+   "size": [
+    64,
+    52
+   ]
+  },
+  "Nature/Birch Tree.png": {
+   "about": "Birch Tree, 80 × 96.",
+   "size": [
+    80,
+    96
+   ]
+  },
+  "Nature/Boulder.png": {
+   "about": "Boulder, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Nature/Bush.png": {
+   "about": "Bush, 64 × 52.",
+   "size": [
+    64,
+    52
+   ]
+  },
+  "Nature/Cactus.png": {
+   "about": "Cactus, 56 × 64.",
+   "size": [
+    56,
+    64
+   ]
+  },
+  "Nature/Cherry Tree.png": {
+   "about": "Cherry Tree, 96 × 92.",
+   "size": [
+    96,
+    92
+   ]
+  },
+  "Nature/Coral.png": {
+   "about": "Coral, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Nature/Crystal Blue.png": {
+   "about": "Crystal Blue, 56 × 64.",
+   "size": [
+    56,
+    64
+   ]
+  },
+  "Nature/Crystal Green.png": {
+   "about": "Crystal Green, 56 × 64.",
+   "size": [
+    56,
+    64
+   ]
+  },
+  "Nature/Crystal Purple.png": {
+   "about": "Crystal Purple, 52 × 64.",
+   "size": [
+    52,
+    64
+   ]
+  },
+  "Nature/Dead Tree.png": {
+   "about": "Dead Tree, 92 × 96.",
+   "size": [
+    92,
+    96
+   ]
+  },
+  "Nature/Fallen Branch.png": {
+   "about": "Fallen Branch, 64 × 56.",
+   "size": [
+    64,
+    56
+   ]
+  },
+  "Nature/Fern.png": {
+   "about": "Fern, 64 × 56.",
+   "size": [
+    64,
+    56
+   ]
+  },
+  "Nature/Flower Blue.png": {
+   "about": "Flower Blue, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Nature/Flower Red.png": {
+   "about": "Flower Red, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Nature/Flower Yellow.png": {
+   "about": "Flower Yellow, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Nature/Grass.png": {
+   "about": "Grass, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Nature/Jungle Tree.png": {
+   "about": "Jungle Tree, 96 × 96.",
+   "size": [
+    96,
+    96
+   ]
+  },
+  "Nature/Lavender.png": {
+   "about": "Lavender, 52 × 64.",
+   "size": [
+    52,
+    64
+   ]
+  },
+  "Nature/Leaf.png": {
+   "about": "Leaf, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Nature/Lily Pad.png": {
+   "about": "Lily Pad, 64 × 52.",
+   "size": [
+    64,
+    52
+   ]
+  },
+  "Nature/Lily.png": {
+   "about": "Lily, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Nature/Log.png": {
+   "about": "Log, 64 × 52.",
+   "size": [
+    64,
+    52
+   ]
+  },
+  "Nature/Mossy Rock.png": {
+   "about": "Mossy Rock, 64 × 52.",
+   "size": [
+    64,
+    52
+   ]
+  },
+  "Nature/Mushroom Blue.png": {
+   "about": "Mushroom Blue, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Nature/Mushroom Brown.png": {
+   "about": "Mushroom Brown, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Nature/Mushroom Red.png": {
+   "about": "Mushroom Red, 56 × 64.",
+   "size": [
+    56,
+    64
+   ]
+  },
+  "Nature/Oak Tree.png": {
+   "about": "Oak Tree, 96 × 96.",
+   "size": [
+    96,
+    96
+   ]
+  },
+  "Nature/Palm Tree.png": {
+   "about": "Palm Tree, 88 × 96.",
+   "size": [
+    88,
+    96
+   ]
+  },
+  "Nature/Pine Tree.png": {
+   "about": "Pine Tree, 76 × 96.",
+   "size": [
+    76,
+    96
+   ]
+  },
+  "Nature/Reeds.png": {
+   "about": "Reeds, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Nature/Rock.png": {
+   "about": "Rock, 64 × 56.",
+   "size": [
+    64,
+    56
+   ]
+  },
+  "Nature/Snowy Tree.png": {
+   "about": "Snowy Tree, 84 × 96.",
+   "size": [
+    84,
+    96
+   ]
+  },
+  "Nature/Stump.png": {
+   "about": "Stump, 64 × 52.",
+   "size": [
+    64,
+    52
+   ]
+  },
+  "Nature/Succulent.png": {
+   "about": "Succulent, 64 × 56.",
+   "size": [
+    64,
+    56
+   ]
+  },
+  "Nature/Sunflower.png": {
+   "about": "Sunflower, 52 × 64.",
+   "size": [
+    52,
+    64
+   ]
+  },
+  "Nature/Tulip.png": {
+   "about": "Tulip, 48 × 64.",
+   "size": [
+    48,
+    64
+   ]
+  },
+  "Nature/Willow Tree.png": {
+   "about": "Willow Tree, 96 × 96.",
+   "size": [
+    96,
+    96
+   ]
+  },
+  "Space and Sci-Fi/Alien Egg.png": {
+   "about": "Alien Egg, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Space and Sci-Fi/Asteroid.png": {
+   "about": "Asteroid, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Space and Sci-Fi/Circuit Board.png": {
+   "about": "Circuit Board, 64 × 52.",
+   "size": [
+    64,
+    52
+   ]
+  },
+  "Space and Sci-Fi/Comet Core.png": {
+   "about": "Comet Core, 64 × 60.",
+   "size": [
+    64,
+    60
+   ]
+  },
+  "Space and Sci-Fi/Computer.png": {
+   "about": "Computer, 64 × 56.",
+   "size": [
+    64,
+    56
+   ]
+  },
+  "Space and Sci-Fi/Cryopod.png": {
+   "about": "Cryopod, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Space and Sci-Fi/Escape Pod.png": {
+   "about": "Escape Pod, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Space and Sci-Fi/Fuel Cell.png": {
+   "about": "Fuel Cell, 40 × 64.",
+   "size": [
+    40,
+    64
+   ]
+  },
+  "Space and Sci-Fi/Laser Turret.png": {
+   "about": "Laser Turret, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Space and Sci-Fi/Moon.png": {
+   "about": "Moon, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Space and Sci-Fi/Planet Earth.png": {
+   "about": "Planet Earth, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Space and Sci-Fi/Planet Gas.png": {
+   "about": "Planet Gas, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Space and Sci-Fi/Planet Ice.png": {
+   "about": "Planet Ice, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Space and Sci-Fi/Planet Mars.png": {
+   "about": "Planet Mars, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Space and Sci-Fi/Planet Ring.png": {
+   "about": "Planet Ring, 96 × 60.",
+   "size": [
+    96,
+    60
+   ]
+  },
+  "Space and Sci-Fi/Power Core.png": {
+   "about": "Power Core, 56 × 64.",
+   "size": [
+    56,
+    64
+   ]
+  },
+  "Space and Sci-Fi/Radar Dish.png": {
+   "about": "Radar Dish, 56 × 64.",
+   "size": [
+    56,
+    64
+   ]
+  },
+  "Space and Sci-Fi/Reactor.png": {
+   "about": "Reactor, 64 × 64.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Space and Sci-Fi/Robot Arm.png": {
+   "about": "Robot Arm, 60 × 64.",
+   "size": [
+    60,
+    64
+   ]
+  },
+  "Space and Sci-Fi/Satellite.png": {
+   "about": "Satellite, 64 × 48.",
+   "size": [
+    64,
+    48
+   ]
+  },
+  "Space and Sci-Fi/Server.png": {
+   "about": "Server, 44 × 64.",
+   "size": [
+    44,
+    64
+   ]
+  },
+  "Space and Sci-Fi/Space Station.png": {
+   "about": "Space Station, 96 × 84.",
+   "size": [
+    96,
+    84
+   ]
+  },
+  "Space and Sci-Fi/Spacecraft.png": {
+   "about": "Spacecraft, 64 × 48.",
+   "size": [
+    64,
+    48
+   ]
+  },
+  "Space and Sci-Fi/Terminal.png": {
+   "about": "Terminal, 44 × 64.",
+   "size": [
+    44,
+    64
+   ]
+  },
+  "Space and Sci-Fi/UFO.png": {
+   "about": "UFO, 64 × 32.",
+   "size": [
+    64,
+    32
+   ]
+  },
+  "Terrain/Beach Tile.png": {
+   "about": "Beach Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side (top edge, for the surface row).",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Brick Tile.png": {
+   "about": "Brick Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Cobblestone Tile.png": {
+   "about": "Cobblestone Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Conveyor.png": {
+   "about": "Conveyor, 64 × 32.",
+   "size": [
+    64,
+    32
+   ]
+  },
+  "Terrain/Cracked Tile.png": {
+   "about": "Cracked Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Deep Water.png": {
+   "about": "Deep Water, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side (top edge, for the surface row).",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Desert Tile.png": {
+   "about": "Desert Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Dirt Tile.png": {
+   "about": "Dirt Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Floating Island.png": {
+   "about": "Floating Island, 64 × 52.",
+   "size": [
+    64,
+    52
+   ]
+  },
+  "Terrain/Forest Tile.png": {
+   "about": "Forest Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Grass Tile.png": {
+   "about": "Grass Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side (top edge, for the surface row).",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Gravel Tile.png": {
+   "about": "Gravel Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Ice Tile.png": {
+   "about": "Ice Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Ladder.png": {
+   "about": "Ladder, 36 × 64.",
+   "size": [
+    36,
+    64
+   ]
+  },
+  "Terrain/Lava Tile.png": {
+   "about": "Lava Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Metal Tile.png": {
+   "about": "Metal Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Moss Tile.png": {
+   "about": "Moss Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Platform Grass.png": {
+   "about": "Platform Grass, 64 × 32. A 64 × 32 platform piece: it repeats seamlessly side to side.",
+   "size": [
+    64,
+    32
+   ]
+  },
+  "Terrain/Platform Ice.png": {
+   "about": "Platform Ice, 64 × 32. A 64 × 32 platform piece: it repeats seamlessly side to side.",
+   "size": [
+    64,
+    32
+   ]
+  },
+  "Terrain/Platform Lava.png": {
+   "about": "Platform Lava, 64 × 32. A 64 × 32 platform piece: it repeats seamlessly side to side.",
+   "size": [
+    64,
+    32
+   ]
+  },
+  "Terrain/Platform Metal.png": {
+   "about": "Platform Metal, 64 × 32. A 64 × 32 platform piece: it repeats seamlessly side to side.",
+   "size": [
+    64,
+    32
+   ]
+  },
+  "Terrain/Platform Stone.png": {
+   "about": "Platform Stone, 64 × 32. A 64 × 32 platform piece: it repeats seamlessly side to side.",
+   "size": [
+    64,
+    32
+   ]
+  },
+  "Terrain/Platform Wood.png": {
+   "about": "Platform Wood, 64 × 32. A 64 × 32 platform piece: it repeats seamlessly side to side.",
+   "size": [
+    64,
+    32
+   ]
+  },
+  "Terrain/Rope.png": {
+   "about": "Rope, 16 × 64.",
+   "size": [
+    16,
+    64
+   ]
+  },
+  "Terrain/Sand Tile.png": {
+   "about": "Sand Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Shallow Water.png": {
+   "about": "Shallow Water, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side (top edge, for the surface row).",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Slope Grass.png": {
+   "about": "Slope Grass, 64 × 64. Fits the 64 × 64 tile grid.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Slope Stone.png": {
+   "about": "Slope Stone, 64 × 64. Fits the 64 × 64 tile grid.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Snow Tile.png": {
+   "about": "Snow Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side (top edge, for the surface row).",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Spike Tile.png": {
+   "about": "Spike Tile, 64 × 64. Fits the 64 × 64 tile grid.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Stepping Stone.png": {
+   "about": "Stepping Stone, 64 × 64. Fits the 64 × 64 tile grid.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Stone Tile.png": {
+   "about": "Stone Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Swamp Tile.png": {
+   "about": "Swamp Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side (top edge, for the surface row).",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Water Tile.png": {
+   "about": "Water Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side (top edge, for the surface row).",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "Terrain/Wood Tile.png": {
+   "about": "Wood Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+   "size": [
+    64,
+    64
+   ]
+  },
+  "UI/Arrow Down.png": {
+   "about": "Arrow Down, 28 × 32.",
+   "size": [
+    28,
+    32
+   ]
+  },
+  "UI/Arrow Left.png": {
+   "about": "Arrow Left, 32 × 28.",
+   "size": [
+    32,
+    28
+   ]
+  },
+  "UI/Arrow Right.png": {
+   "about": "Arrow Right, 32 × 28.",
+   "size": [
+    32,
+    28
+   ]
+  },
+  "UI/Arrow Up.png": {
+   "about": "Arrow Up, 28 × 32.",
+   "size": [
+    28,
+    32
+   ]
+  },
+  "UI/Badge.png": {
+   "about": "Badge, 28 × 32.",
+   "size": [
+    28,
+    32
+   ]
+  },
+  "UI/Checkmark.png": {
+   "about": "Checkmark, 32 × 32.",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "UI/Crosshair.png": {
+   "about": "Crosshair, 32 × 32.",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "UI/Cursor.png": {
+   "about": "Cursor, 24 × 32.",
+   "size": [
+    24,
+    32
+   ]
+  },
+  "UI/Exclamation.png": {
+   "about": "Exclamation, 32 × 32.",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "UI/Hand Pointer.png": {
+   "about": "Hand Pointer, 28 × 32.",
+   "size": [
+    28,
+    32
+   ]
+  },
+  "UI/Health Cross.png": {
+   "about": "Health Cross, 32 × 32.",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "UI/Heart Empty.png": {
+   "about": "Heart Empty, 32 × 32.",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "UI/Heart Full.png": {
+   "about": "Heart Full, 32 × 32.",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "UI/Mana Empty.png": {
+   "about": "Mana Empty, 28 × 32.",
+   "size": [
+    28,
+    32
+   ]
+  },
+  "UI/Mana Full.png": {
+   "about": "Mana Full, 28 × 32.",
+   "size": [
+    28,
+    32
+   ]
+  },
+  "UI/Pause.png": {
+   "about": "Pause, 32 × 32.",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "UI/Play.png": {
+   "about": "Play, 32 × 32.",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "UI/Question Mark.png": {
+   "about": "Question Mark, 32 × 32.",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "UI/Stop.png": {
+   "about": "Stop, 32 × 32.",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "UI/X Mark.png": {
+   "about": "X Mark, 32 × 32.",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "Vehicles/Airplane.png": {
+   "about": "Airplane, 96 × 64.",
+   "size": [
+    96,
+    64
+   ]
+  },
+  "Vehicles/Ambulance.png": {
+   "about": "Ambulance, 96 × 72.",
+   "size": [
+    96,
+    72
+   ]
+  },
+  "Vehicles/Bicycle.png": {
+   "about": "Bicycle, 96 × 84.",
+   "size": [
+    96,
+    84
+   ]
+  },
+  "Vehicles/Bulldozer.png": {
+   "about": "Bulldozer, 96 × 76.",
+   "size": [
+    96,
+    76
+   ]
+  },
+  "Vehicles/Bus.png": {
+   "about": "Bus, 96 × 56.",
+   "size": [
+    96,
+    56
+   ]
+  },
+  "Vehicles/Car.png": {
+   "about": "Car, 96 × 60.",
+   "size": [
+    96,
+    60
+   ]
+  },
+  "Vehicles/Fire Truck.png": {
+   "about": "Fire Truck, 96 × 72.",
+   "size": [
+    96,
+    72
+   ]
+  },
+  "Vehicles/Fishing Boat.png": {
+   "about": "Fishing Boat, 96 × 84.",
+   "size": [
+    96,
+    84
+   ]
+  },
+  "Vehicles/Helicopter.png": {
+   "about": "Helicopter, 96 × 64.",
+   "size": [
+    96,
+    64
+   ]
+  },
+  "Vehicles/Motorcycle.png": {
+   "about": "Motorcycle, 96 × 88.",
+   "size": [
+    96,
+    88
+   ]
+  },
+  "Vehicles/Pickup.png": {
+   "about": "Pickup, 96 × 60.",
+   "size": [
+    96,
+    60
+   ]
+  },
+  "Vehicles/Police Car.png": {
+   "about": "Police Car, 96 × 64.",
+   "size": [
+    96,
+    64
+   ]
+  },
+  "Vehicles/Rocket.png": {
+   "about": "Rocket, 32 × 96.",
+   "size": [
+    32,
+    96
+   ]
+  },
+  "Vehicles/Sailboat.png": {
+   "about": "Sailboat, 88 × 96.",
+   "size": [
+    88,
+    96
+   ]
+  },
+  "Vehicles/Scooter.png": {
+   "about": "Scooter, 96 × 96.",
+   "size": [
+    96,
+    96
+   ]
+  },
+  "Vehicles/Submarine.png": {
+   "about": "Submarine, 96 × 84.",
+   "size": [
+    96,
+    84
+   ]
+  },
+  "Vehicles/Tank.png": {
+   "about": "Tank, 96 × 84.",
+   "size": [
+    96,
+    84
+   ]
+  },
+  "Vehicles/Taxi.png": {
+   "about": "Taxi, 96 × 64.",
+   "size": [
+    96,
+    64
+   ]
+  },
+  "Vehicles/Tractor.png": {
+   "about": "Tractor, 96 × 88.",
+   "size": [
+    96,
+    88
+   ]
+  },
+  "Vehicles/Van.png": {
+   "about": "Van, 96 × 68.",
+   "size": [
+    96,
+    68
+   ]
+  },
+  "Weapons and Tools/Axe.png": {
+   "about": "Axe, 44 × 48.",
+   "size": [
+    44,
+    48
+   ]
+  },
+  "Weapons and Tools/Battleaxe.png": {
+   "about": "Battleaxe, 40 × 48.",
+   "size": [
+    40,
+    48
+   ]
+  },
+  "Weapons and Tools/Boomerang.png": {
+   "about": "Boomerang, 48 × 44.",
+   "size": [
+    48,
+    44
+   ]
+  },
+  "Weapons and Tools/Bow.png": {
+   "about": "Bow, 44 × 48.",
+   "size": [
+    44,
+    48
+   ]
+  },
+  "Weapons and Tools/Broadsword.png": {
+   "about": "Broadsword, 48 × 48.",
+   "size": [
+    48,
+    48
+   ]
+  },
+  "Weapons and Tools/Crossbow.png": {
+   "about": "Crossbow, 48 × 44.",
+   "size": [
+    48,
+    44
+   ]
+  },
+  "Weapons and Tools/Curved Sword.png": {
+   "about": "Curved Sword, 48 × 48.",
+   "size": [
+    48,
+    48
+   ]
+  },
+  "Weapons and Tools/Dagger.png": {
+   "about": "Dagger, 44 × 48.",
+   "size": [
+    44,
+    48
+   ]
+  },
+  "Weapons and Tools/Fishing Rod.png": {
+   "about": "Fishing Rod, 48 × 48.",
+   "size": [
+    48,
+    48
+   ]
+  },
+  "Weapons and Tools/Flashlight.png": {
+   "about": "Flashlight, 48 × 40.",
+   "size": [
+    48,
+    40
+   ]
+  },
+  "Weapons and Tools/Hammer.png": {
+   "about": "Hammer, 40 × 48.",
+   "size": [
+    40,
+    48
+   ]
+  },
+  "Weapons and Tools/Lantern.png": {
+   "about": "Lantern, 36 × 48.",
+   "size": [
+    36,
+    48
+   ]
+  },
+  "Weapons and Tools/Mace.png": {
+   "about": "Mace, 44 × 48.",
+   "size": [
+    44,
+    48
+   ]
+  },
+  "Weapons and Tools/Magic Energy Orb.png": {
+   "about": "Magic Energy Orb, 48 × 48.",
+   "size": [
+    48,
+    48
+   ]
+  },
+  "Weapons and Tools/Pickaxe.png": {
+   "about": "Pickaxe, 44 × 48.",
+   "size": [
+    44,
+    48
+   ]
+  },
+  "Weapons and Tools/Plasma Tool.png": {
+   "about": "Plasma Tool, 48 × 48.",
+   "size": [
+    48,
+    48
+   ]
+  },
+  "Weapons and Tools/Rake.png": {
+   "about": "Rake, 44 × 48.",
+   "size": [
+    44,
+    48
+   ]
+  },
+  "Weapons and Tools/Round Shield.png": {
+   "about": "Round Shield, 48 × 48.",
+   "size": [
+    48,
+    48
+   ]
+  },
+  "Weapons and Tools/Saw.png": {
+   "about": "Saw, 48 × 40.",
+   "size": [
+    48,
+    40
+   ]
+  },
+  "Weapons and Tools/Sci Fi Ray Emitter.png": {
+   "about": "Sci Fi Ray Emitter, 48 × 48.",
+   "size": [
+    48,
+    48
+   ]
+  },
+  "Weapons and Tools/Sci Fi Scanner.png": {
+   "about": "Sci Fi Scanner, 48 × 44.",
+   "size": [
+    48,
+    44
+   ]
+  },
+  "Weapons and Tools/Scissors.png": {
+   "about": "Scissors, 48 × 48.",
+   "size": [
+    48,
+    48
+   ]
+  },
+  "Weapons and Tools/Shield.png": {
+   "about": "Shield, 36 × 48.",
+   "size": [
+    36,
+    48
+   ]
+  },
+  "Weapons and Tools/Shovel.png": {
+   "about": "Shovel, 40 × 48.",
+   "size": [
+    40,
+    48
+   ]
+  },
+  "Weapons and Tools/Spear.png": {
+   "about": "Spear, 44 × 48.",
+   "size": [
+    44,
+    48
+   ]
+  },
+  "Weapons and Tools/Staff.png": {
+   "about": "Staff, 40 × 48.",
+   "size": [
+    40,
+    48
+   ]
+  },
+  "Weapons and Tools/Sword.png": {
+   "about": "Sword, 48 × 48.",
+   "size": [
+    48,
+    48
+   ]
+  },
+  "Weapons and Tools/Trident.png": {
+   "about": "Trident, 44 × 48.",
+   "size": [
+    44,
+    48
+   ]
+  },
+  "Weapons and Tools/Wand.png": {
+   "about": "Wand, 36 × 48.",
+   "size": [
+    36,
+    48
+   ]
+  },
+  "Weapons and Tools/Wrench.png": {
+   "about": "Wrench, 44 × 48.",
+   "size": [
+    44,
+    48
+   ]
+  }
+ }
+}

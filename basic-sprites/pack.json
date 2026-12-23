@@ -1,0 +1,94 @@
+{
+ "name": "Basic Sprites",
+ "description": "Small pictures and sprite sheets for scene objects: a crate, a star, a heart, spikes, and a spinning coin, a hopping blob and a flapping bird. Drawn by tools/make-basic-sprites.js.",
+ "credit": "power5.js",
+ "license": "MIT",
+ "files": {
+  "Things/Crate.png": {
+   "about": "A wooden crate, 32 × 32.",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "Things/Star.png": {
+   "about": "A yellow star, 32 × 32.",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "Things/Heart.png": {
+   "about": "A red heart, for lives or health, 32 × 32.",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "Things/Spikes.png": {
+   "about": "A row of spikes, 32 × 32: touch it and you lose.",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "Animated/Coin.png": {
+   "about": "A spinning coin, 8 frames of 32 × 32 (spin, 12 fps).",
+   "size": [
+    256,
+    32
+   ],
+   "sprite": {
+    "frameWidth": 32,
+    "frameHeight": 32,
+    "animations": {
+     "spin": {
+      "frames": "0-7",
+      "fps": 12
+     }
+    },
+    "play": "spin"
+   }
+  },
+  "Animated/Blob.png": {
+   "about": "A green blob, 10 frames of 32 × 32: idle (0-3, 6 fps) and hop (4-9, 12 fps).",
+   "size": [
+    320,
+    32
+   ],
+   "sprite": {
+    "frameWidth": 32,
+    "frameHeight": 32,
+    "animations": {
+     "idle": {
+      "frames": "0-3",
+      "fps": 6
+     },
+     "hop": {
+      "frames": "4-9",
+      "fps": 12
+     }
+    },
+    "play": "idle"
+   }
+  },
+  "Animated/Bird.png": {
+   "about": "A bird flapping its wings, 4 frames of 32 × 32 (fly, 10 fps). It faces right.",
+   "size": [
+    128,
+    32
+   ],
+   "sprite": {
+    "frameWidth": 32,
+    "frameHeight": 32,
+    "animations": {
+     "fly": {
+      "frames": "0-3",
+      "fps": 10
+     }
+    },
+    "play": "fly"
+   }
+  }
+ }
+}
