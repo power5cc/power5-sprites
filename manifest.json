@@ -1,0 +1,7678 @@
+{
+ "format": 1,
+ "prefix": "factory:sprites/",
+ "kinds": {
+  "sprites": {
+   "label": "Sprites",
+   "packs": [
+    {
+     "id": "basic-sprites",
+     "name": "Basic Sprites",
+     "description": "Small pictures and sprite sheets for scene objects: a crate, a star, a heart, spikes, and a spinning coin, a hopping blob and a flapping bird. Drawn by tools/make-basic-sprites.js.",
+     "credit": "power5.js",
+     "license": "MIT",
+     "files": [
+      {
+       "path": "basic-sprites/Animated/Bird.png",
+       "name": "Bird",
+       "folder": "Animated",
+       "bytes": 896,
+       "about": "A bird flapping its wings, 4 frames of 32 × 32 (fly, 10 fps). It faces right.",
+       "sprite": {
+        "frameWidth": 32,
+        "frameHeight": 32,
+        "animations": {
+         "fly": {
+          "frames": "0-3",
+          "fps": 10
+         }
+        },
+        "play": "fly"
+       },
+       "size": [
+        128,
+        32
+       ]
+      },
+      {
+       "path": "basic-sprites/Animated/Blob.png",
+       "name": "Blob",
+       "folder": "Animated",
+       "bytes": 3748,
+       "about": "A green blob, 10 frames of 32 × 32: idle (0-3, 6 fps) and hop (4-9, 12 fps).",
+       "sprite": {
+        "frameWidth": 32,
+        "frameHeight": 32,
+        "animations": {
+         "idle": {
+          "frames": "0-3",
+          "fps": 6
+         },
+         "hop": {
+          "frames": "4-9",
+          "fps": 12
+         }
+        },
+        "play": "idle"
+       },
+       "size": [
+        320,
+        32
+       ]
+      },
+      {
+       "path": "basic-sprites/Animated/Coin.png",
+       "name": "Coin",
+       "folder": "Animated",
+       "bytes": 1547,
+       "about": "A spinning coin, 8 frames of 32 × 32 (spin, 12 fps).",
+       "sprite": {
+        "frameWidth": 32,
+        "frameHeight": 32,
+        "animations": {
+         "spin": {
+          "frames": "0-7",
+          "fps": 12
+         }
+        },
+        "play": "spin"
+       },
+       "size": [
+        256,
+        32
+       ]
+      },
+      {
+       "path": "basic-sprites/Things/Crate.png",
+       "name": "Crate",
+       "folder": "Things",
+       "bytes": 304,
+       "about": "A wooden crate, 32 × 32.",
+       "size": [
+        32,
+        32
+       ]
+      },
+      {
+       "path": "basic-sprites/Things/Heart.png",
+       "name": "Heart",
+       "folder": "Things",
+       "bytes": 523,
+       "about": "A red heart, for lives or health, 32 × 32.",
+       "size": [
+        32,
+        32
+       ]
+      },
+      {
+       "path": "basic-sprites/Things/Spikes.png",
+       "name": "Spikes",
+       "folder": "Things",
+       "bytes": 268,
+       "about": "A row of spikes, 32 × 32: touch it and you lose.",
+       "size": [
+        32,
+        32
+       ]
+      },
+      {
+       "path": "basic-sprites/Things/Star.png",
+       "name": "Star",
+       "folder": "Things",
+       "bytes": 561,
+       "about": "A yellow star, 32 × 32.",
+       "size": [
+        32,
+        32
+       ]
+      }
+     ]
+    },
+    {
+     "id": "illustrated-sprites",
+     "name": "Illustrated Sprites",
+     "description": "410 illustrated pictures (characters, enemies, animals, nature, buildings, food, vehicles, tiles and more) and 131 animated sprite sheets of the characters, enemies, animals and effects. Transparent PNGs; sheets are one row of frames.",
+     "credit": "Illustrated Game Sprites",
+     "license": "MIT",
+     "files": [
+      {
+       "path": "illustrated-sprites/Animals/Bat.png",
+       "name": "Bat",
+       "folder": "Animals",
+       "bytes": 5422,
+       "about": "Bat, 64 × 48.",
+       "size": [
+        64,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Bear.png",
+       "name": "Bear",
+       "folder": "Animals",
+       "bytes": 8417,
+       "about": "Bear, 64 × 56.",
+       "size": [
+        64,
+        56
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Cat.png",
+       "name": "Cat",
+       "folder": "Animals",
+       "bytes": 7757,
+       "about": "Cat, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Chicken.png",
+       "name": "Chicken",
+       "folder": "Animals",
+       "bytes": 6797,
+       "about": "Chicken, 56 × 64.",
+       "size": [
+        56,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Cow.png",
+       "name": "Cow",
+       "folder": "Animals",
+       "bytes": 7615,
+       "about": "Cow, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Crow.png",
+       "name": "Crow",
+       "folder": "Animals",
+       "bytes": 5930,
+       "about": "Crow, 64 × 56.",
+       "size": [
+        64,
+        56
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Deer.png",
+       "name": "Deer",
+       "folder": "Animals",
+       "bytes": 6508,
+       "about": "Deer, 60 × 64.",
+       "size": [
+        60,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Dog.png",
+       "name": "Dog",
+       "folder": "Animals",
+       "bytes": 8215,
+       "about": "Dog, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Duck.png",
+       "name": "Duck",
+       "folder": "Animals",
+       "bytes": 6818,
+       "about": "Duck, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Eagle.png",
+       "name": "Eagle",
+       "folder": "Animals",
+       "bytes": 7478,
+       "about": "Eagle, 60 × 64.",
+       "size": [
+        60,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Fish.png",
+       "name": "Fish",
+       "folder": "Animals",
+       "bytes": 4626,
+       "about": "Fish, 64 × 36.",
+       "size": [
+        64,
+        36
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Fox.png",
+       "name": "Fox",
+       "folder": "Animals",
+       "bytes": 6209,
+       "about": "Fox, 64 × 52.",
+       "size": [
+        64,
+        52
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Frog.png",
+       "name": "Frog",
+       "folder": "Animals",
+       "bytes": 6730,
+       "about": "Frog, 64 × 48.",
+       "size": [
+        64,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Goat.png",
+       "name": "Goat",
+       "folder": "Animals",
+       "bytes": 7564,
+       "about": "Goat, 60 × 64.",
+       "size": [
+        60,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Goose.png",
+       "name": "Goose",
+       "folder": "Animals",
+       "bytes": 5565,
+       "about": "Goose, 60 × 64.",
+       "size": [
+        60,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Hedgehog.png",
+       "name": "Hedgehog",
+       "folder": "Animals",
+       "bytes": 7502,
+       "about": "Hedgehog, 64 × 48.",
+       "size": [
+        64,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Horse.png",
+       "name": "Horse",
+       "folder": "Animals",
+       "bytes": 7755,
+       "about": "Horse, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Moose.png",
+       "name": "Moose",
+       "folder": "Animals",
+       "bytes": 7809,
+       "about": "Moose, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Mouse.png",
+       "name": "Mouse",
+       "folder": "Animals",
+       "bytes": 5345,
+       "about": "Mouse, 64 × 48.",
+       "size": [
+        64,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Octopus.png",
+       "name": "Octopus",
+       "folder": "Animals",
+       "bytes": 8231,
+       "about": "Octopus, 64 × 56.",
+       "size": [
+        64,
+        56
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Owl.png",
+       "name": "Owl",
+       "folder": "Animals",
+       "bytes": 7374,
+       "about": "Owl, 56 × 64.",
+       "size": [
+        56,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Parrot.png",
+       "name": "Parrot",
+       "folder": "Animals",
+       "bytes": 6243,
+       "about": "Parrot, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Pig.png",
+       "name": "Pig",
+       "folder": "Animals",
+       "bytes": 6844,
+       "about": "Pig, 64 × 48.",
+       "size": [
+        64,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Rabbit.png",
+       "name": "Rabbit",
+       "folder": "Animals",
+       "bytes": 7480,
+       "about": "Rabbit, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Rat.png",
+       "name": "Rat",
+       "folder": "Animals",
+       "bytes": 5041,
+       "about": "Rat, 64 × 44.",
+       "size": [
+        64,
+        44
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Shark.png",
+       "name": "Shark",
+       "folder": "Animals",
+       "bytes": 5514,
+       "about": "Shark, 64 × 48.",
+       "size": [
+        64,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Sheep.png",
+       "name": "Sheep",
+       "folder": "Animals",
+       "bytes": 7645,
+       "about": "Sheep, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Squirrel.png",
+       "name": "Squirrel",
+       "folder": "Animals",
+       "bytes": 8932,
+       "about": "Squirrel, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Turtle.png",
+       "name": "Turtle",
+       "folder": "Animals",
+       "bytes": 5892,
+       "about": "Turtle, 64 × 44.",
+       "size": [
+        64,
+        44
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animals/Wolf.png",
+       "name": "Wolf",
+       "folder": "Animals",
+       "bytes": 7055,
+       "about": "Wolf, 64 × 56.",
+       "size": [
+        64,
+        56
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Bat.png",
+       "name": "Bat",
+       "folder": "Animated Animals",
+       "bytes": 14575,
+       "about": "Bat, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Bear.png",
+       "name": "Bear",
+       "folder": "Animated Animals",
+       "bytes": 19279,
+       "about": "Bear, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Cat.png",
+       "name": "Cat",
+       "folder": "Animated Animals",
+       "bytes": 15933,
+       "about": "Cat, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Chicken.png",
+       "name": "Chicken",
+       "folder": "Animated Animals",
+       "bytes": 17327,
+       "about": "Chicken, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Cow.png",
+       "name": "Cow",
+       "folder": "Animated Animals",
+       "bytes": 19396,
+       "about": "Cow, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Crow.png",
+       "name": "Crow",
+       "folder": "Animated Animals",
+       "bytes": 16450,
+       "about": "Crow, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Deer.png",
+       "name": "Deer",
+       "folder": "Animated Animals",
+       "bytes": 16763,
+       "about": "Deer, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Dog.png",
+       "name": "Dog",
+       "folder": "Animated Animals",
+       "bytes": 18808,
+       "about": "Dog, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Duck.png",
+       "name": "Duck",
+       "folder": "Animated Animals",
+       "bytes": 17315,
+       "about": "Duck, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Eagle.png",
+       "name": "Eagle",
+       "folder": "Animated Animals",
+       "bytes": 17160,
+       "about": "Eagle, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Fish.png",
+       "name": "Fish",
+       "folder": "Animated Animals",
+       "bytes": 14786,
+       "about": "Fish, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Fox.png",
+       "name": "Fox",
+       "folder": "Animated Animals",
+       "bytes": 39203,
+       "about": "Fox, running cycle: 12 frames of 64 × 64 (run, 12 fps). It faces right.",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 12,
+        "animations": {
+         "run": {
+          "frames": "0-11",
+          "fps": 12
+         }
+        },
+        "play": "run"
+       },
+       "size": [
+        768,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Frog.png",
+       "name": "Frog",
+       "folder": "Animated Animals",
+       "bytes": 13783,
+       "about": "Frog, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Goat.png",
+       "name": "Goat",
+       "folder": "Animated Animals",
+       "bytes": 22919,
+       "about": "Goat, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Goose.png",
+       "name": "Goose",
+       "folder": "Animated Animals",
+       "bytes": 14691,
+       "about": "Goose, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Hedgehog.png",
+       "name": "Hedgehog",
+       "folder": "Animated Animals",
+       "bytes": 17949,
+       "about": "Hedgehog, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Horse.png",
+       "name": "Horse",
+       "folder": "Animated Animals",
+       "bytes": 17436,
+       "about": "Horse, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Moose.png",
+       "name": "Moose",
+       "folder": "Animated Animals",
+       "bytes": 23091,
+       "about": "Moose, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Mouse.png",
+       "name": "Mouse",
+       "folder": "Animated Animals",
+       "bytes": 9889,
+       "about": "Mouse, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Octopus.png",
+       "name": "Octopus",
+       "folder": "Animated Animals",
+       "bytes": 19578,
+       "about": "Octopus, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Owl.png",
+       "name": "Owl",
+       "folder": "Animated Animals",
+       "bytes": 17459,
+       "about": "Owl, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Parrot.png",
+       "name": "Parrot",
+       "folder": "Animated Animals",
+       "bytes": 15332,
+       "about": "Parrot, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Pig.png",
+       "name": "Pig",
+       "folder": "Animated Animals",
+       "bytes": 16629,
+       "about": "Pig, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Rabbit.png",
+       "name": "Rabbit",
+       "folder": "Animated Animals",
+       "bytes": 13969,
+       "about": "Rabbit, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Rat.png",
+       "name": "Rat",
+       "folder": "Animated Animals",
+       "bytes": 11620,
+       "about": "Rat, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Shark.png",
+       "name": "Shark",
+       "folder": "Animated Animals",
+       "bytes": 13462,
+       "about": "Shark, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Sheep.png",
+       "name": "Sheep",
+       "folder": "Animated Animals",
+       "bytes": 19186,
+       "about": "Sheep, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Squirrel.png",
+       "name": "Squirrel",
+       "folder": "Animated Animals",
+       "bytes": 16282,
+       "about": "Squirrel, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Turtle.png",
+       "name": "Turtle",
+       "folder": "Animated Animals",
+       "bytes": 17487,
+       "about": "Turtle, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Animals/Wolf.png",
+       "name": "Wolf",
+       "folder": "Animated Animals",
+       "bytes": 17855,
+       "about": "Wolf, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Archer.png",
+       "name": "Archer",
+       "folder": "Animated Characters",
+       "bytes": 19196,
+       "about": "Archer, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Astronaut.png",
+       "name": "Astronaut",
+       "folder": "Animated Characters",
+       "bytes": 20625,
+       "about": "Astronaut, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Baker.png",
+       "name": "Baker",
+       "folder": "Animated Characters",
+       "bytes": 20256,
+       "about": "Baker, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Bard.png",
+       "name": "Bard",
+       "folder": "Animated Characters",
+       "bytes": 19761,
+       "about": "Bard, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Blacksmith.png",
+       "name": "Blacksmith",
+       "folder": "Animated Characters",
+       "bytes": 17722,
+       "about": "Blacksmith, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Captain.png",
+       "name": "Captain",
+       "folder": "Animated Characters",
+       "bytes": 18690,
+       "about": "Captain, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Chef.png",
+       "name": "Chef",
+       "folder": "Animated Characters",
+       "bytes": 19752,
+       "about": "Chef, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Cyborg.png",
+       "name": "Cyborg",
+       "folder": "Animated Characters",
+       "bytes": 17962,
+       "about": "Cyborg, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Detective.png",
+       "name": "Detective",
+       "folder": "Animated Characters",
+       "bytes": 18805,
+       "about": "Detective, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Doctor.png",
+       "name": "Doctor",
+       "folder": "Animated Characters",
+       "bytes": 17263,
+       "about": "Doctor, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Explorer.png",
+       "name": "Explorer",
+       "folder": "Animated Characters",
+       "bytes": 20346,
+       "about": "Explorer, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Farmer.png",
+       "name": "Farmer",
+       "folder": "Animated Characters",
+       "bytes": 18983,
+       "about": "Farmer, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Firefighter.png",
+       "name": "Firefighter",
+       "folder": "Animated Characters",
+       "bytes": 19464,
+       "about": "Firefighter, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Jester.png",
+       "name": "Jester",
+       "folder": "Animated Characters",
+       "bytes": 18979,
+       "about": "Jester, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/King.png",
+       "name": "King",
+       "folder": "Animated Characters",
+       "bytes": 22139,
+       "about": "King, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Knight.png",
+       "name": "Knight",
+       "folder": "Animated Characters",
+       "bytes": 57318,
+       "about": "Knight, walk cycle: 12 frames of 64 × 64 (walk, 12 fps). It faces right.",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 12,
+        "animations": {
+         "walk": {
+          "frames": "0-11",
+          "fps": 12
+         }
+        },
+        "play": "walk"
+       },
+       "size": [
+        768,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Mage Fire.png",
+       "name": "Mage Fire",
+       "folder": "Animated Characters",
+       "bytes": 24093,
+       "about": "Mage Fire, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Mage Ice.png",
+       "name": "Mage Ice",
+       "folder": "Animated Characters",
+       "bytes": 22069,
+       "about": "Mage Ice, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Mechanic.png",
+       "name": "Mechanic",
+       "folder": "Animated Characters",
+       "bytes": 18087,
+       "about": "Mechanic, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Merchant.png",
+       "name": "Merchant",
+       "folder": "Animated Characters",
+       "bytes": 19822,
+       "about": "Merchant, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Miner.png",
+       "name": "Miner",
+       "folder": "Animated Characters",
+       "bytes": 21071,
+       "about": "Miner, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Monk.png",
+       "name": "Monk",
+       "folder": "Animated Characters",
+       "bytes": 18753,
+       "about": "Monk, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Ninja.png",
+       "name": "Ninja",
+       "folder": "Animated Characters",
+       "bytes": 54592,
+       "about": "Ninja, running cycle: 12 frames of 64 × 64 (run, 12 fps). It faces right.",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 12,
+        "animations": {
+         "run": {
+          "frames": "0-11",
+          "fps": 12
+         }
+        },
+        "play": "run"
+       },
+       "size": [
+        768,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Paladin.png",
+       "name": "Paladin",
+       "folder": "Animated Characters",
+       "bytes": 20146,
+       "about": "Paladin, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Pilot.png",
+       "name": "Pilot",
+       "folder": "Animated Characters",
+       "bytes": 18643,
+       "about": "Pilot, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Pirate.png",
+       "name": "Pirate",
+       "folder": "Animated Characters",
+       "bytes": 19880,
+       "about": "Pirate, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Prince.png",
+       "name": "Prince",
+       "folder": "Animated Characters",
+       "bytes": 19757,
+       "about": "Prince, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Princess.png",
+       "name": "Princess",
+       "folder": "Animated Characters",
+       "bytes": 18234,
+       "about": "Princess, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Punk.png",
+       "name": "Punk",
+       "folder": "Animated Characters",
+       "bytes": 15123,
+       "about": "Punk, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Queen.png",
+       "name": "Queen",
+       "folder": "Animated Characters",
+       "bytes": 19598,
+       "about": "Queen, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Ranger Desert.png",
+       "name": "Ranger Desert",
+       "folder": "Animated Characters",
+       "bytes": 19634,
+       "about": "Ranger Desert, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Ranger.png",
+       "name": "Ranger",
+       "folder": "Animated Characters",
+       "bytes": 20055,
+       "about": "Ranger, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Robot.png",
+       "name": "Robot",
+       "folder": "Animated Characters",
+       "bytes": 18156,
+       "about": "Robot, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Rogue.png",
+       "name": "Rogue",
+       "folder": "Animated Characters",
+       "bytes": 18441,
+       "about": "Rogue, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Sailor.png",
+       "name": "Sailor",
+       "folder": "Animated Characters",
+       "bytes": 20336,
+       "about": "Sailor, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Samurai.png",
+       "name": "Samurai",
+       "folder": "Animated Characters",
+       "bytes": 18801,
+       "about": "Samurai, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Scientist.png",
+       "name": "Scientist",
+       "folder": "Animated Characters",
+       "bytes": 18795,
+       "about": "Scientist, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Villager.png",
+       "name": "Villager",
+       "folder": "Animated Characters",
+       "bytes": 17399,
+       "about": "Villager, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Witch.png",
+       "name": "Witch",
+       "folder": "Animated Characters",
+       "bytes": 20792,
+       "about": "Witch, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Characters/Wizard.png",
+       "name": "Wizard",
+       "folder": "Animated Characters",
+       "bytes": 69584,
+       "about": "Wizard, casting a magic spell: 12 frames of 64 × 64 (cast, 12 fps, plays once). It faces right.",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 12,
+        "animations": {
+         "cast": {
+          "frames": "0-11",
+          "fps": 12,
+          "loop": false
+         }
+        },
+        "play": "cast"
+       },
+       "size": [
+        768,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Arrow Projectile.png",
+       "name": "Arrow Projectile",
+       "folder": "Animated Effects",
+       "bytes": 8046,
+       "about": "Arrow Projectile, animated: 4 frames of 64 × 64 (play, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Bloodless Hit.png",
+       "name": "Bloodless Hit",
+       "folder": "Animated Effects",
+       "bytes": 10773,
+       "about": "Bloodless Hit, animated: 4 frames of 64 × 64 (play, 8 fps, plays once).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8,
+          "loop": false
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Blue Flame.png",
+       "name": "Blue Flame",
+       "folder": "Animated Effects",
+       "bytes": 15608,
+       "about": "Blue Flame, animated: 4 frames of 64 × 64 (play, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Bullet.png",
+       "name": "Bullet",
+       "folder": "Animated Effects",
+       "bytes": 6857,
+       "about": "Bullet, animated: 4 frames of 64 × 64 (play, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Comet.png",
+       "name": "Comet",
+       "folder": "Animated Effects",
+       "bytes": 14138,
+       "about": "Comet, animated: 4 frames of 64 × 64 (play, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Dust Puff.png",
+       "name": "Dust Puff",
+       "folder": "Animated Effects",
+       "bytes": 18824,
+       "about": "Dust Puff, animated: 4 frames of 64 × 64 (play, 8 fps, plays once).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8,
+          "loop": false
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Explosion.png",
+       "name": "Explosion",
+       "folder": "Animated Effects",
+       "bytes": 64912,
+       "about": "Explosion, expansion followed by dissipating sparks and smoke: 12 frames of 64 × 64 (play, 12 fps, plays once).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 12,
+        "animations": {
+         "play": {
+          "frames": "0-11",
+          "fps": 12,
+          "loop": false
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        768,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Fireball.png",
+       "name": "Fireball",
+       "folder": "Animated Effects",
+       "bytes": 36523,
+       "about": "Fireball, looping flaming projectile: 12 frames of 64 × 64 (fly, 12 fps). It faces right.",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 12,
+        "animations": {
+         "fly": {
+          "frames": "0-11",
+          "fps": 12
+         }
+        },
+        "play": "fly"
+       },
+       "size": [
+        768,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Flame.png",
+       "name": "Flame",
+       "folder": "Animated Effects",
+       "bytes": 15986,
+       "about": "Flame, animated: 4 frames of 64 × 64 (play, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Heal Aura.png",
+       "name": "Heal Aura",
+       "folder": "Animated Effects",
+       "bytes": 22865,
+       "about": "Heal Aura, animated: 4 frames of 64 × 64 (play, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Iceball.png",
+       "name": "Iceball",
+       "folder": "Animated Effects",
+       "bytes": 20900,
+       "about": "Iceball, animated: 4 frames of 64 × 64 (play, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Laser Blue.png",
+       "name": "Laser Blue",
+       "folder": "Animated Effects",
+       "bytes": 11245,
+       "about": "Laser Blue, animated: 4 frames of 64 × 64 (play, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Laser Red.png",
+       "name": "Laser Red",
+       "folder": "Animated Effects",
+       "bytes": 11359,
+       "about": "Laser Red, animated: 4 frames of 64 × 64 (play, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Lightning.png",
+       "name": "Lightning",
+       "folder": "Animated Effects",
+       "bytes": 15984,
+       "about": "Lightning, animated: 4 frames of 64 × 64 (play, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Magic Burst.png",
+       "name": "Magic Burst",
+       "folder": "Animated Effects",
+       "bytes": 46438,
+       "about": "Magic Burst, expanding standalone magical burst and dissipating sparks: 12 frames of 64 × 64 (play, 12 fps, plays once).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 12,
+        "animations": {
+         "play": {
+          "frames": "0-11",
+          "fps": 12,
+          "loop": false
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        768,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Meteor.png",
+       "name": "Meteor",
+       "folder": "Animated Effects",
+       "bytes": 12796,
+       "about": "Meteor, animated: 4 frames of 64 × 64 (play, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Poison Cloud.png",
+       "name": "Poison Cloud",
+       "folder": "Animated Effects",
+       "bytes": 19076,
+       "about": "Poison Cloud, animated: 4 frames of 64 × 64 (play, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Shield Aura.png",
+       "name": "Shield Aura",
+       "folder": "Animated Effects",
+       "bytes": 26884,
+       "about": "Shield Aura, animated: 4 frames of 64 × 64 (play, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Shockwave.png",
+       "name": "Shockwave",
+       "folder": "Animated Effects",
+       "bytes": 17490,
+       "about": "Shockwave, animated: 4 frames of 64 × 64 (play, 8 fps, plays once).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8,
+          "loop": false
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Slash.png",
+       "name": "Slash",
+       "folder": "Animated Effects",
+       "bytes": 10809,
+       "about": "Slash, animated: 4 frames of 64 × 64 (play, 8 fps, plays once).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8,
+          "loop": false
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Smoke Puff.png",
+       "name": "Smoke Puff",
+       "folder": "Animated Effects",
+       "bytes": 17045,
+       "about": "Smoke Puff, animated: 4 frames of 64 × 64 (play, 8 fps, plays once).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8,
+          "loop": false
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Sparkle.png",
+       "name": "Sparkle",
+       "folder": "Animated Effects",
+       "bytes": 32944,
+       "about": "Sparkle, twinkle growing brighter then shrinking: 12 frames of 64 × 64 (fly, 12 fps, plays once).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 12,
+        "animations": {
+         "fly": {
+          "frames": "0-11",
+          "fps": 12,
+          "loop": false
+         }
+        },
+        "play": "fly"
+       },
+       "size": [
+        768,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Teleport Swirl.png",
+       "name": "Teleport Swirl",
+       "folder": "Animated Effects",
+       "bytes": 21767,
+       "about": "Teleport Swirl, animated: 4 frames of 64 × 64 (play, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Water Splash.png",
+       "name": "Water Splash",
+       "folder": "Animated Effects",
+       "bytes": 46707,
+       "about": "Water Splash, splash expanding upward then falling into droplets: 12 frames of 64 × 64 (play, 12 fps, plays once).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 12,
+        "animations": {
+         "play": {
+          "frames": "0-11",
+          "fps": 12,
+          "loop": false
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        768,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Wind Gust.png",
+       "name": "Wind Gust",
+       "folder": "Animated Effects",
+       "bytes": 13645,
+       "about": "Wind Gust, animated: 4 frames of 64 × 64 (play, 8 fps, plays once).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "play": {
+          "frames": "0-3",
+          "fps": 8,
+          "loop": false
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Effects/Wizard Magic Cast Burst.png",
+       "name": "Wizard Magic Cast Burst",
+       "folder": "Animated Effects",
+       "bytes": 68244,
+       "about": "Wizard Magic Cast Burst, expanding energetic magical blast then fading: 12 frames of 64 × 64 (play, 12 fps, plays once).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 12,
+        "animations": {
+         "play": {
+          "frames": "0-11",
+          "fps": 12,
+          "loop": false
+         }
+        },
+        "play": "play"
+       },
+       "size": [
+        768,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Alien Brute.png",
+       "name": "Alien Brute",
+       "folder": "Animated Enemies",
+       "bytes": 28153,
+       "about": "Alien Brute, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Alien Invader.png",
+       "name": "Alien Invader",
+       "folder": "Animated Enemies",
+       "bytes": 16177,
+       "about": "Alien Invader, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Bat Monster.png",
+       "name": "Bat Monster",
+       "folder": "Animated Enemies",
+       "bytes": 18792,
+       "about": "Bat Monster, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Blue Slime.png",
+       "name": "Blue Slime",
+       "folder": "Animated Enemies",
+       "bytes": 13991,
+       "about": "Blue Slime, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Cursed Mask.png",
+       "name": "Cursed Mask",
+       "folder": "Animated Enemies",
+       "bytes": 19403,
+       "about": "Cursed Mask, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Cyclops.png",
+       "name": "Cyclops",
+       "folder": "Animated Enemies",
+       "bytes": 26661,
+       "about": "Cyclops, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Dark Knight.png",
+       "name": "Dark Knight",
+       "folder": "Animated Enemies",
+       "bytes": 19979,
+       "about": "Dark Knight, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Demon.png",
+       "name": "Demon",
+       "folder": "Animated Enemies",
+       "bytes": 26913,
+       "about": "Demon, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Dragon.png",
+       "name": "Dragon",
+       "folder": "Animated Enemies",
+       "bytes": 109407,
+       "about": "Dragon, flying wingbeat cycle: 12 frames of 96 × 96 (fly, 12 fps). It faces right.",
+       "sprite": {
+        "frameWidth": 96,
+        "frameHeight": 96,
+        "frames": 12,
+        "animations": {
+         "fly": {
+          "frames": "0-11",
+          "fps": 12
+         }
+        },
+        "play": "fly"
+       },
+       "size": [
+        1152,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Drone.png",
+       "name": "Drone",
+       "folder": "Animated Enemies",
+       "bytes": 14226,
+       "about": "Drone, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Eye Monster.png",
+       "name": "Eye Monster",
+       "folder": "Animated Enemies",
+       "bytes": 21538,
+       "about": "Eye Monster, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Fire Elemental.png",
+       "name": "Fire Elemental",
+       "folder": "Animated Enemies",
+       "bytes": 26916,
+       "about": "Fire Elemental, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Gargoyle.png",
+       "name": "Gargoyle",
+       "folder": "Animated Enemies",
+       "bytes": 25440,
+       "about": "Gargoyle, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Ghost.png",
+       "name": "Ghost",
+       "folder": "Animated Enemies",
+       "bytes": 16996,
+       "about": "Ghost, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Goblin.png",
+       "name": "Goblin",
+       "folder": "Animated Enemies",
+       "bytes": 21804,
+       "about": "Goblin, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Green Slime.png",
+       "name": "Green Slime",
+       "folder": "Animated Enemies",
+       "bytes": 37402,
+       "about": "Green Slime, squash, leap, land and recover loop: 12 frames of 64 × 64 (hop, 12 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 12,
+        "animations": {
+         "hop": {
+          "frames": "0-11",
+          "fps": 12
+         }
+        },
+        "play": "hop"
+       },
+       "size": [
+        768,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Ice Golem.png",
+       "name": "Ice Golem",
+       "folder": "Animated Enemies",
+       "bytes": 27429,
+       "about": "Ice Golem, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Imp.png",
+       "name": "Imp",
+       "folder": "Animated Enemies",
+       "bytes": 16755,
+       "about": "Imp, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Mimic.png",
+       "name": "Mimic",
+       "folder": "Animated Enemies",
+       "bytes": 21467,
+       "about": "Mimic, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Mummy.png",
+       "name": "Mummy",
+       "folder": "Animated Enemies",
+       "bytes": 22561,
+       "about": "Mummy, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Mushroom Monster.png",
+       "name": "Mushroom Monster",
+       "folder": "Animated Enemies",
+       "bytes": 26243,
+       "about": "Mushroom Monster, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Ogre.png",
+       "name": "Ogre",
+       "folder": "Animated Enemies",
+       "bytes": 26848,
+       "about": "Ogre, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Orc.png",
+       "name": "Orc",
+       "folder": "Animated Enemies",
+       "bytes": 22725,
+       "about": "Orc, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Red Slime.png",
+       "name": "Red Slime",
+       "folder": "Animated Enemies",
+       "bytes": 14008,
+       "about": "Red Slime, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Robot Guard.png",
+       "name": "Robot Guard",
+       "folder": "Animated Enemies",
+       "bytes": 18519,
+       "about": "Robot Guard, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Rock Golem.png",
+       "name": "Rock Golem",
+       "folder": "Animated Enemies",
+       "bytes": 29803,
+       "about": "Rock Golem, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Shadow Beast.png",
+       "name": "Shadow Beast",
+       "folder": "Animated Enemies",
+       "bytes": 17722,
+       "about": "Shadow Beast, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Skeleton.png",
+       "name": "Skeleton",
+       "folder": "Animated Enemies",
+       "bytes": 48615,
+       "about": "Skeleton, walking cycle: 12 frames of 64 × 64 (walk, 12 fps). It faces right.",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 12,
+        "animations": {
+         "walk": {
+          "frames": "0-11",
+          "fps": 12
+         }
+        },
+        "play": "walk"
+       },
+       "size": [
+        768,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Spider Monster.png",
+       "name": "Spider Monster",
+       "folder": "Animated Enemies",
+       "bytes": 16691,
+       "about": "Spider Monster, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Troll.png",
+       "name": "Troll",
+       "folder": "Animated Enemies",
+       "bytes": 30244,
+       "about": "Troll, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Vampire.png",
+       "name": "Vampire",
+       "folder": "Animated Enemies",
+       "bytes": 22562,
+       "about": "Vampire, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Water Elemental.png",
+       "name": "Water Elemental",
+       "folder": "Animated Enemies",
+       "bytes": 28482,
+       "about": "Water Elemental, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Werewolf.png",
+       "name": "Werewolf",
+       "folder": "Animated Enemies",
+       "bytes": 22781,
+       "about": "Werewolf, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Wyvern.png",
+       "name": "Wyvern",
+       "folder": "Animated Enemies",
+       "bytes": 42930,
+       "about": "Wyvern, moving: 4 frames of 96 × 96 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 96,
+        "frameHeight": 96,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        384,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Animated Enemies/Zombie.png",
+       "name": "Zombie",
+       "folder": "Animated Enemies",
+       "bytes": 19462,
+       "about": "Zombie, moving: 4 frames of 64 × 64 (move, 8 fps).",
+       "sprite": {
+        "frameWidth": 64,
+        "frameHeight": 64,
+        "frames": 4,
+        "animations": {
+         "move": {
+          "frames": "0-3",
+          "fps": 8
+         }
+        },
+        "play": "move"
+       },
+       "size": [
+        256,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Arch.png",
+       "name": "Arch",
+       "folder": "Buildings",
+       "bytes": 14884,
+       "about": "Arch, 88 × 96.",
+       "size": [
+        88,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Bakery.png",
+       "name": "Bakery",
+       "folder": "Buildings",
+       "bytes": 20788,
+       "about": "Bakery, 96 × 88.",
+       "size": [
+        96,
+        88
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Barn.png",
+       "name": "Barn",
+       "folder": "Buildings",
+       "bytes": 16368,
+       "about": "Barn, 96 × 88.",
+       "size": [
+        96,
+        88
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Blacksmith Shop.png",
+       "name": "Blacksmith Shop",
+       "folder": "Buildings",
+       "bytes": 21238,
+       "about": "Blacksmith Shop, 96 × 92.",
+       "size": [
+        96,
+        92
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Brick House.png",
+       "name": "Brick House",
+       "folder": "Buildings",
+       "bytes": 21605,
+       "about": "Brick House, 96 × 96.",
+       "size": [
+        96,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Bridge.png",
+       "name": "Bridge",
+       "folder": "Buildings",
+       "bytes": 12889,
+       "about": "Bridge, 96 × 68.",
+       "size": [
+        96,
+        68
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Cabin.png",
+       "name": "Cabin",
+       "folder": "Buildings",
+       "bytes": 18780,
+       "about": "Cabin, 96 × 92.",
+       "size": [
+        96,
+        92
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Castle Tower.png",
+       "name": "Castle Tower",
+       "folder": "Buildings",
+       "bytes": 11567,
+       "about": "Castle Tower, 60 × 96.",
+       "size": [
+        60,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Castle.png",
+       "name": "Castle",
+       "folder": "Buildings",
+       "bytes": 20547,
+       "about": "Castle, 96 × 96.",
+       "size": [
+        96,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Cottage.png",
+       "name": "Cottage",
+       "folder": "Buildings",
+       "bytes": 20450,
+       "about": "Cottage, 96 × 92.",
+       "size": [
+        96,
+        92
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Door.png",
+       "name": "Door",
+       "folder": "Buildings",
+       "bytes": 19849,
+       "about": "Door, 84 × 96.",
+       "size": [
+        84,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Greenhouse.png",
+       "name": "Greenhouse",
+       "folder": "Buildings",
+       "bytes": 22041,
+       "about": "Greenhouse, 96 × 96.",
+       "size": [
+        96,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Igloo.png",
+       "name": "Igloo",
+       "folder": "Buildings",
+       "bytes": 16121,
+       "about": "Igloo, 96 × 76.",
+       "size": [
+        96,
+        76
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Library.png",
+       "name": "Library",
+       "folder": "Buildings",
+       "bytes": 20651,
+       "about": "Library, 92 × 96.",
+       "size": [
+        92,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Lighthouse.png",
+       "name": "Lighthouse",
+       "folder": "Buildings",
+       "bytes": 11435,
+       "about": "Lighthouse, 64 × 96.",
+       "size": [
+        64,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Rope Bridge.png",
+       "name": "Rope Bridge",
+       "folder": "Buildings",
+       "bytes": 13387,
+       "about": "Rope Bridge, 96 × 68.",
+       "size": [
+        96,
+        68
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Ruins.png",
+       "name": "Ruins",
+       "folder": "Buildings",
+       "bytes": 18420,
+       "about": "Ruins, 96 × 88.",
+       "size": [
+        96,
+        88
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Shop.png",
+       "name": "Shop",
+       "folder": "Buildings",
+       "bytes": 21300,
+       "about": "Shop, 96 × 92.",
+       "size": [
+        96,
+        92
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Stable.png",
+       "name": "Stable",
+       "folder": "Buildings",
+       "bytes": 16871,
+       "about": "Stable, 96 × 76.",
+       "size": [
+        96,
+        76
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Stone Gate.png",
+       "name": "Stone Gate",
+       "folder": "Buildings",
+       "bytes": 19557,
+       "about": "Stone Gate, 96 × 80.",
+       "size": [
+        96,
+        80
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Stone House.png",
+       "name": "Stone House",
+       "folder": "Buildings",
+       "bytes": 21555,
+       "about": "Stone House, 96 × 96.",
+       "size": [
+        96,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Tavern.png",
+       "name": "Tavern",
+       "folder": "Buildings",
+       "bytes": 20690,
+       "about": "Tavern, 96 × 96.",
+       "size": [
+        96,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Temple.png",
+       "name": "Temple",
+       "folder": "Buildings",
+       "bytes": 18806,
+       "about": "Temple, 92 × 96.",
+       "size": [
+        92,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Tent.png",
+       "name": "Tent",
+       "folder": "Buildings",
+       "bytes": 14521,
+       "about": "Tent, 96 × 80.",
+       "size": [
+        96,
+        80
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Tipi.png",
+       "name": "Tipi",
+       "folder": "Buildings",
+       "bytes": 15004,
+       "about": "Tipi, 96 × 96.",
+       "size": [
+        96,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Watchtower.png",
+       "name": "Watchtower",
+       "folder": "Buildings",
+       "bytes": 12449,
+       "about": "Watchtower, 56 × 96.",
+       "size": [
+        56,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Watermill.png",
+       "name": "Watermill",
+       "folder": "Buildings",
+       "bytes": 21226,
+       "about": "Watermill, 96 × 96.",
+       "size": [
+        96,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Well.png",
+       "name": "Well",
+       "folder": "Buildings",
+       "bytes": 17766,
+       "about": "Well, 84 × 96.",
+       "size": [
+        84,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Windmill.png",
+       "name": "Windmill",
+       "folder": "Buildings",
+       "bytes": 16248,
+       "about": "Windmill, 76 × 96.",
+       "size": [
+        76,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Buildings/Wooden Gate.png",
+       "name": "Wooden Gate",
+       "folder": "Buildings",
+       "bytes": 19118,
+       "about": "Wooden Gate, 96 × 84.",
+       "size": [
+        96,
+        84
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Archer.png",
+       "name": "Archer",
+       "folder": "Characters",
+       "bytes": 5859,
+       "about": "Archer, 48 × 64.",
+       "size": [
+        48,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Astronaut.png",
+       "name": "Astronaut",
+       "folder": "Characters",
+       "bytes": 5357,
+       "about": "Astronaut, 36 × 64.",
+       "size": [
+        36,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Baker.png",
+       "name": "Baker",
+       "folder": "Characters",
+       "bytes": 4537,
+       "about": "Baker, 32 × 64.",
+       "size": [
+        32,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Bard.png",
+       "name": "Bard",
+       "folder": "Characters",
+       "bytes": 5895,
+       "about": "Bard, 44 × 64.",
+       "size": [
+        44,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Blacksmith.png",
+       "name": "Blacksmith",
+       "folder": "Characters",
+       "bytes": 5798,
+       "about": "Blacksmith, 44 × 64.",
+       "size": [
+        44,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Captain.png",
+       "name": "Captain",
+       "folder": "Characters",
+       "bytes": 5928,
+       "about": "Captain, 44 × 64.",
+       "size": [
+        44,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Chef.png",
+       "name": "Chef",
+       "folder": "Characters",
+       "bytes": 5341,
+       "about": "Chef, 44 × 64.",
+       "size": [
+        44,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Cyborg.png",
+       "name": "Cyborg",
+       "folder": "Characters",
+       "bytes": 4441,
+       "about": "Cyborg, 32 × 64.",
+       "size": [
+        32,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Detective.png",
+       "name": "Detective",
+       "folder": "Characters",
+       "bytes": 4939,
+       "about": "Detective, 40 × 64.",
+       "size": [
+        40,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Doctor.png",
+       "name": "Doctor",
+       "folder": "Characters",
+       "bytes": 4330,
+       "about": "Doctor, 32 × 64.",
+       "size": [
+        32,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Explorer.png",
+       "name": "Explorer",
+       "folder": "Characters",
+       "bytes": 4627,
+       "about": "Explorer, 32 × 64.",
+       "size": [
+        32,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Farmer.png",
+       "name": "Farmer",
+       "folder": "Characters",
+       "bytes": 5343,
+       "about": "Farmer, 40 × 64.",
+       "size": [
+        40,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Firefighter.png",
+       "name": "Firefighter",
+       "folder": "Characters",
+       "bytes": 5104,
+       "about": "Firefighter, 40 × 64.",
+       "size": [
+        40,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Jester.png",
+       "name": "Jester",
+       "folder": "Characters",
+       "bytes": 5861,
+       "about": "Jester, 48 × 64.",
+       "size": [
+        48,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/King.png",
+       "name": "King",
+       "folder": "Characters",
+       "bytes": 7200,
+       "about": "King, 56 × 64.",
+       "size": [
+        56,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Knight.png",
+       "name": "Knight",
+       "folder": "Characters",
+       "bytes": 6300,
+       "about": "Knight, 48 × 64.",
+       "size": [
+        48,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Mage Fire.png",
+       "name": "Mage Fire",
+       "folder": "Characters",
+       "bytes": 6820,
+       "about": "Mage Fire, 52 × 64.",
+       "size": [
+        52,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Mage Ice.png",
+       "name": "Mage Ice",
+       "folder": "Characters",
+       "bytes": 6815,
+       "about": "Mage Ice, 52 × 64.",
+       "size": [
+        52,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Mechanic.png",
+       "name": "Mechanic",
+       "folder": "Characters",
+       "bytes": 4719,
+       "about": "Mechanic, 36 × 64.",
+       "size": [
+        36,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Merchant.png",
+       "name": "Merchant",
+       "folder": "Characters",
+       "bytes": 6232,
+       "about": "Merchant, 48 × 64.",
+       "size": [
+        48,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Miner.png",
+       "name": "Miner",
+       "folder": "Characters",
+       "bytes": 5937,
+       "about": "Miner, 40 × 64.",
+       "size": [
+        40,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Monk.png",
+       "name": "Monk",
+       "folder": "Characters",
+       "bytes": 4419,
+       "about": "Monk, 32 × 64.",
+       "size": [
+        32,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Ninja.png",
+       "name": "Ninja",
+       "folder": "Characters",
+       "bytes": 5444,
+       "about": "Ninja, 44 × 64.",
+       "size": [
+        44,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Paladin.png",
+       "name": "Paladin",
+       "folder": "Characters",
+       "bytes": 6553,
+       "about": "Paladin, 44 × 64.",
+       "size": [
+        44,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Pilot.png",
+       "name": "Pilot",
+       "folder": "Characters",
+       "bytes": 4822,
+       "about": "Pilot, 36 × 64.",
+       "size": [
+        36,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Pirate.png",
+       "name": "Pirate",
+       "folder": "Characters",
+       "bytes": 5819,
+       "about": "Pirate, 44 × 64.",
+       "size": [
+        44,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Prince.png",
+       "name": "Prince",
+       "folder": "Characters",
+       "bytes": 5153,
+       "about": "Prince, 40 × 64.",
+       "size": [
+        40,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Princess.png",
+       "name": "Princess",
+       "folder": "Characters",
+       "bytes": 5628,
+       "about": "Princess, 48 × 64.",
+       "size": [
+        48,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Punk.png",
+       "name": "Punk",
+       "folder": "Characters",
+       "bytes": 4638,
+       "about": "Punk, 36 × 64.",
+       "size": [
+        36,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Queen.png",
+       "name": "Queen",
+       "folder": "Characters",
+       "bytes": 5837,
+       "about": "Queen, 52 × 64.",
+       "size": [
+        52,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Ranger Desert.png",
+       "name": "Ranger Desert",
+       "folder": "Characters",
+       "bytes": 6702,
+       "about": "Ranger Desert, 52 × 64.",
+       "size": [
+        52,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Ranger.png",
+       "name": "Ranger",
+       "folder": "Characters",
+       "bytes": 6039,
+       "about": "Ranger, 44 × 64.",
+       "size": [
+        44,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Robot.png",
+       "name": "Robot",
+       "folder": "Characters",
+       "bytes": 5292,
+       "about": "Robot, 36 × 64.",
+       "size": [
+        36,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Rogue.png",
+       "name": "Rogue",
+       "folder": "Characters",
+       "bytes": 5132,
+       "about": "Rogue, 40 × 64.",
+       "size": [
+        40,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Sailor.png",
+       "name": "Sailor",
+       "folder": "Characters",
+       "bytes": 4593,
+       "about": "Sailor, 32 × 64.",
+       "size": [
+        32,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Samurai.png",
+       "name": "Samurai",
+       "folder": "Characters",
+       "bytes": 5375,
+       "about": "Samurai, 44 × 64.",
+       "size": [
+        44,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Scientist.png",
+       "name": "Scientist",
+       "folder": "Characters",
+       "bytes": 4605,
+       "about": "Scientist, 32 × 64.",
+       "size": [
+        32,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Villager.png",
+       "name": "Villager",
+       "folder": "Characters",
+       "bytes": 3891,
+       "about": "Villager, 28 × 64.",
+       "size": [
+        28,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Witch.png",
+       "name": "Witch",
+       "folder": "Characters",
+       "bytes": 5861,
+       "about": "Witch, 44 × 64.",
+       "size": [
+        44,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Characters/Wizard.png",
+       "name": "Wizard",
+       "folder": "Characters",
+       "bytes": 6769,
+       "about": "Wizard, 48 × 64.",
+       "size": [
+        48,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Amethyst.png",
+       "name": "Amethyst",
+       "folder": "Collectibles",
+       "bytes": 3145,
+       "about": "Amethyst, 32 × 40.",
+       "size": [
+        32,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Battery.png",
+       "name": "Battery",
+       "folder": "Collectibles",
+       "bytes": 2302,
+       "about": "Battery, 24 × 40.",
+       "size": [
+        24,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Blue Heart.png",
+       "name": "Blue Heart",
+       "folder": "Collectibles",
+       "bytes": 3347,
+       "about": "Blue Heart, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Copper Coin.png",
+       "name": "Copper Coin",
+       "folder": "Collectibles",
+       "bytes": 3958,
+       "about": "Copper Coin, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Diamond.png",
+       "name": "Diamond",
+       "folder": "Collectibles",
+       "bytes": 2757,
+       "about": "Diamond, 40 × 32.",
+       "size": [
+        40,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Elixir.png",
+       "name": "Elixir",
+       "folder": "Collectibles",
+       "bytes": 2682,
+       "about": "Elixir, 32 × 40.",
+       "size": [
+        32,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Emerald.png",
+       "name": "Emerald",
+       "folder": "Collectibles",
+       "bytes": 3354,
+       "about": "Emerald, 36 × 40.",
+       "size": [
+        36,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Energy Orb.png",
+       "name": "Energy Orb",
+       "folder": "Collectibles",
+       "bytes": 3656,
+       "about": "Energy Orb, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Gift.png",
+       "name": "Gift",
+       "folder": "Collectibles",
+       "bytes": 3583,
+       "about": "Gift, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Gold Coin.png",
+       "name": "Gold Coin",
+       "folder": "Collectibles",
+       "bytes": 4100,
+       "about": "Gold Coin, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Golden Key.png",
+       "name": "Golden Key",
+       "folder": "Collectibles",
+       "bytes": 2369,
+       "about": "Golden Key, 36 × 40.",
+       "size": [
+        36,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Health Potion.png",
+       "name": "Health Potion",
+       "folder": "Collectibles",
+       "bytes": 2911,
+       "about": "Health Potion, 32 × 40.",
+       "size": [
+        32,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Heart.png",
+       "name": "Heart",
+       "folder": "Collectibles",
+       "bytes": 3359,
+       "about": "Heart, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Hourglass.png",
+       "name": "Hourglass",
+       "folder": "Collectibles",
+       "bytes": 2938,
+       "about": "Hourglass, 28 × 40.",
+       "size": [
+        28,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Key.png",
+       "name": "Key",
+       "folder": "Collectibles",
+       "bytes": 2232,
+       "about": "Key, 36 × 40.",
+       "size": [
+        36,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Lightning Boost.png",
+       "name": "Lightning Boost",
+       "folder": "Collectibles",
+       "bytes": 3483,
+       "about": "Lightning Boost, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Magnet.png",
+       "name": "Magnet",
+       "folder": "Collectibles",
+       "bytes": 3506,
+       "about": "Magnet, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Mana Potion.png",
+       "name": "Mana Potion",
+       "folder": "Collectibles",
+       "bytes": 2814,
+       "about": "Mana Potion, 32 × 40.",
+       "size": [
+        32,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Medal.png",
+       "name": "Medal",
+       "folder": "Collectibles",
+       "bytes": 2651,
+       "about": "Medal, 28 × 40.",
+       "size": [
+        28,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Pearl.png",
+       "name": "Pearl",
+       "folder": "Collectibles",
+       "bytes": 3398,
+       "about": "Pearl, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Poison Potion.png",
+       "name": "Poison Potion",
+       "folder": "Collectibles",
+       "bytes": 2672,
+       "about": "Poison Potion, 28 × 40.",
+       "size": [
+        28,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Ruby.png",
+       "name": "Ruby",
+       "folder": "Collectibles",
+       "bytes": 3616,
+       "about": "Ruby, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Sapphire.png",
+       "name": "Sapphire",
+       "folder": "Collectibles",
+       "bytes": 3402,
+       "about": "Sapphire, 36 × 40.",
+       "size": [
+        36,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Scroll.png",
+       "name": "Scroll",
+       "folder": "Collectibles",
+       "bytes": 2741,
+       "about": "Scroll, 40 × 32.",
+       "size": [
+        40,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Silver Coin.png",
+       "name": "Silver Coin",
+       "folder": "Collectibles",
+       "bytes": 4117,
+       "about": "Silver Coin, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Silver Key.png",
+       "name": "Silver Key",
+       "folder": "Collectibles",
+       "bytes": 2258,
+       "about": "Silver Key, 32 × 40.",
+       "size": [
+        32,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Spellbook.png",
+       "name": "Spellbook",
+       "folder": "Collectibles",
+       "bytes": 3843,
+       "about": "Spellbook, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Star.png",
+       "name": "Star",
+       "folder": "Collectibles",
+       "bytes": 2897,
+       "about": "Star, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Treasure Crown.png",
+       "name": "Treasure Crown",
+       "folder": "Collectibles",
+       "bytes": 3271,
+       "about": "Treasure Crown, 40 × 32.",
+       "size": [
+        40,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Collectibles/Trophy.png",
+       "name": "Trophy",
+       "folder": "Collectibles",
+       "bytes": 3580,
+       "about": "Trophy, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Arrow Projectile.png",
+       "name": "Arrow Projectile",
+       "folder": "Effects",
+       "bytes": 3046,
+       "about": "Arrow Projectile, 64 × 28.",
+       "size": [
+        64,
+        28
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Bloodless Hit.png",
+       "name": "Bloodless Hit",
+       "folder": "Effects",
+       "bytes": 6498,
+       "about": "Bloodless Hit, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Blue Flame.png",
+       "name": "Blue Flame",
+       "folder": "Effects",
+       "bytes": 7761,
+       "about": "Blue Flame, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Bullet.png",
+       "name": "Bullet",
+       "folder": "Effects",
+       "bytes": 3557,
+       "about": "Bullet, 64 × 32.",
+       "size": [
+        64,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Comet.png",
+       "name": "Comet",
+       "folder": "Effects",
+       "bytes": 6142,
+       "about": "Comet, 64 × 52.",
+       "size": [
+        64,
+        52
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Dust Puff.png",
+       "name": "Dust Puff",
+       "folder": "Effects",
+       "bytes": 7234,
+       "about": "Dust Puff, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Explosion.png",
+       "name": "Explosion",
+       "folder": "Effects",
+       "bytes": 9407,
+       "about": "Explosion, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Fireball.png",
+       "name": "Fireball",
+       "folder": "Effects",
+       "bytes": 6924,
+       "about": "Fireball, 64 × 56.",
+       "size": [
+        64,
+        56
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Flame.png",
+       "name": "Flame",
+       "folder": "Effects",
+       "bytes": 7896,
+       "about": "Flame, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Heal Aura.png",
+       "name": "Heal Aura",
+       "folder": "Effects",
+       "bytes": 8122,
+       "about": "Heal Aura, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Iceball.png",
+       "name": "Iceball",
+       "folder": "Effects",
+       "bytes": 6930,
+       "about": "Iceball, 64 × 56.",
+       "size": [
+        64,
+        56
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Laser Blue.png",
+       "name": "Laser Blue",
+       "folder": "Effects",
+       "bytes": 4503,
+       "about": "Laser Blue, 64 × 36.",
+       "size": [
+        64,
+        36
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Laser Red.png",
+       "name": "Laser Red",
+       "folder": "Effects",
+       "bytes": 4308,
+       "about": "Laser Red, 64 × 36.",
+       "size": [
+        64,
+        36
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Lightning.png",
+       "name": "Lightning",
+       "folder": "Effects",
+       "bytes": 6222,
+       "about": "Lightning, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Magic Burst.png",
+       "name": "Magic Burst",
+       "folder": "Effects",
+       "bytes": 9281,
+       "about": "Magic Burst, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Meteor.png",
+       "name": "Meteor",
+       "folder": "Effects",
+       "bytes": 7596,
+       "about": "Meteor, 64 × 56.",
+       "size": [
+        64,
+        56
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Poison Cloud.png",
+       "name": "Poison Cloud",
+       "folder": "Effects",
+       "bytes": 8207,
+       "about": "Poison Cloud, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Shield Aura.png",
+       "name": "Shield Aura",
+       "folder": "Effects",
+       "bytes": 9584,
+       "about": "Shield Aura, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Shockwave.png",
+       "name": "Shockwave",
+       "folder": "Effects",
+       "bytes": 7094,
+       "about": "Shockwave, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Slash.png",
+       "name": "Slash",
+       "folder": "Effects",
+       "bytes": 5663,
+       "about": "Slash, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Smoke Puff.png",
+       "name": "Smoke Puff",
+       "folder": "Effects",
+       "bytes": 8206,
+       "about": "Smoke Puff, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Sparkle.png",
+       "name": "Sparkle",
+       "folder": "Effects",
+       "bytes": 6710,
+       "about": "Sparkle, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Teleport Swirl.png",
+       "name": "Teleport Swirl",
+       "folder": "Effects",
+       "bytes": 9262,
+       "about": "Teleport Swirl, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Water Splash.png",
+       "name": "Water Splash",
+       "folder": "Effects",
+       "bytes": 7668,
+       "about": "Water Splash, 64 × 56.",
+       "size": [
+        64,
+        56
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Effects/Wind Gust.png",
+       "name": "Wind Gust",
+       "folder": "Effects",
+       "bytes": 7460,
+       "about": "Wind Gust, 64 × 52.",
+       "size": [
+        64,
+        52
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Alien Brute.png",
+       "name": "Alien Brute",
+       "folder": "Enemies",
+       "bytes": 10231,
+       "about": "Alien Brute, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Alien Invader.png",
+       "name": "Alien Invader",
+       "folder": "Enemies",
+       "bytes": 7076,
+       "about": "Alien Invader, 60 × 64.",
+       "size": [
+        60,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Bat Monster.png",
+       "name": "Bat Monster",
+       "folder": "Enemies",
+       "bytes": 8284,
+       "about": "Bat Monster, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Blue Slime.png",
+       "name": "Blue Slime",
+       "folder": "Enemies",
+       "bytes": 5395,
+       "about": "Blue Slime, 64 × 44.",
+       "size": [
+        64,
+        44
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Cursed Mask.png",
+       "name": "Cursed Mask",
+       "folder": "Enemies",
+       "bytes": 8710,
+       "about": "Cursed Mask, 60 × 64.",
+       "size": [
+        60,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Cyclops.png",
+       "name": "Cyclops",
+       "folder": "Enemies",
+       "bytes": 9636,
+       "about": "Cyclops, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Dark Knight.png",
+       "name": "Dark Knight",
+       "folder": "Enemies",
+       "bytes": 7344,
+       "about": "Dark Knight, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Demon.png",
+       "name": "Demon",
+       "folder": "Enemies",
+       "bytes": 8964,
+       "about": "Demon, 60 × 64.",
+       "size": [
+        60,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Dragon.png",
+       "name": "Dragon",
+       "folder": "Enemies",
+       "bytes": 21811,
+       "about": "Dragon, 96 × 96.",
+       "size": [
+        96,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Drone.png",
+       "name": "Drone",
+       "folder": "Enemies",
+       "bytes": 4638,
+       "about": "Drone, 64 × 44.",
+       "size": [
+        64,
+        44
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Eye Monster.png",
+       "name": "Eye Monster",
+       "folder": "Enemies",
+       "bytes": 9439,
+       "about": "Eye Monster, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Fire Elemental.png",
+       "name": "Fire Elemental",
+       "folder": "Enemies",
+       "bytes": 8953,
+       "about": "Fire Elemental, 60 × 64.",
+       "size": [
+        60,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Gargoyle.png",
+       "name": "Gargoyle",
+       "folder": "Enemies",
+       "bytes": 9621,
+       "about": "Gargoyle, 60 × 64.",
+       "size": [
+        60,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Ghost.png",
+       "name": "Ghost",
+       "folder": "Enemies",
+       "bytes": 7875,
+       "about": "Ghost, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Goblin.png",
+       "name": "Goblin",
+       "folder": "Enemies",
+       "bytes": 8749,
+       "about": "Goblin, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Green Slime.png",
+       "name": "Green Slime",
+       "folder": "Enemies",
+       "bytes": 5559,
+       "about": "Green Slime, 64 × 44.",
+       "size": [
+        64,
+        44
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Ice Golem.png",
+       "name": "Ice Golem",
+       "folder": "Enemies",
+       "bytes": 9584,
+       "about": "Ice Golem, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Imp.png",
+       "name": "Imp",
+       "folder": "Enemies",
+       "bytes": 7568,
+       "about": "Imp, 56 × 64.",
+       "size": [
+        56,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Mimic.png",
+       "name": "Mimic",
+       "folder": "Enemies",
+       "bytes": 9105,
+       "about": "Mimic, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Mummy.png",
+       "name": "Mummy",
+       "folder": "Enemies",
+       "bytes": 8138,
+       "about": "Mummy, 60 × 64.",
+       "size": [
+        60,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Mushroom Monster.png",
+       "name": "Mushroom Monster",
+       "folder": "Enemies",
+       "bytes": 9320,
+       "about": "Mushroom Monster, 60 × 64.",
+       "size": [
+        60,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Ogre.png",
+       "name": "Ogre",
+       "folder": "Enemies",
+       "bytes": 8835,
+       "about": "Ogre, 60 × 64.",
+       "size": [
+        60,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Orc.png",
+       "name": "Orc",
+       "folder": "Enemies",
+       "bytes": 8814,
+       "about": "Orc, 60 × 64.",
+       "size": [
+        60,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Red Slime.png",
+       "name": "Red Slime",
+       "folder": "Enemies",
+       "bytes": 5281,
+       "about": "Red Slime, 64 × 44.",
+       "size": [
+        64,
+        44
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Robot Guard.png",
+       "name": "Robot Guard",
+       "folder": "Enemies",
+       "bytes": 8007,
+       "about": "Robot Guard, 52 × 64.",
+       "size": [
+        52,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Rock Golem.png",
+       "name": "Rock Golem",
+       "folder": "Enemies",
+       "bytes": 9761,
+       "about": "Rock Golem, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Shadow Beast.png",
+       "name": "Shadow Beast",
+       "folder": "Enemies",
+       "bytes": 9169,
+       "about": "Shadow Beast, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Skeleton.png",
+       "name": "Skeleton",
+       "folder": "Enemies",
+       "bytes": 6937,
+       "about": "Skeleton, 52 × 64.",
+       "size": [
+        52,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Spider Monster.png",
+       "name": "Spider Monster",
+       "folder": "Enemies",
+       "bytes": 7198,
+       "about": "Spider Monster, 64 × 56.",
+       "size": [
+        64,
+        56
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Troll.png",
+       "name": "Troll",
+       "folder": "Enemies",
+       "bytes": 9907,
+       "about": "Troll, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Vampire.png",
+       "name": "Vampire",
+       "folder": "Enemies",
+       "bytes": 7541,
+       "about": "Vampire, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Water Elemental.png",
+       "name": "Water Elemental",
+       "folder": "Enemies",
+       "bytes": 9464,
+       "about": "Water Elemental, 60 × 64.",
+       "size": [
+        60,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Werewolf.png",
+       "name": "Werewolf",
+       "folder": "Enemies",
+       "bytes": 8580,
+       "about": "Werewolf, 56 × 64.",
+       "size": [
+        56,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Wyvern.png",
+       "name": "Wyvern",
+       "folder": "Enemies",
+       "bytes": 17894,
+       "about": "Wyvern, 96 × 96.",
+       "size": [
+        96,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Enemies/Zombie.png",
+       "name": "Zombie",
+       "folder": "Enemies",
+       "bytes": 6841,
+       "about": "Zombie, 56 × 64.",
+       "size": [
+        56,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Apple.png",
+       "name": "Apple",
+       "folder": "Food",
+       "bytes": 3567,
+       "about": "Apple, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Banana.png",
+       "name": "Banana",
+       "folder": "Food",
+       "bytes": 2207,
+       "about": "Banana, 40 × 36.",
+       "size": [
+        40,
+        36
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Bread.png",
+       "name": "Bread",
+       "folder": "Food",
+       "bytes": 3097,
+       "about": "Bread, 40 × 32.",
+       "size": [
+        40,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Broccoli.png",
+       "name": "Broccoli",
+       "folder": "Food",
+       "bytes": 3671,
+       "about": "Broccoli, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Burger.png",
+       "name": "Burger",
+       "folder": "Food",
+       "bytes": 3743,
+       "about": "Burger, 40 × 36.",
+       "size": [
+        40,
+        36
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Carrot.png",
+       "name": "Carrot",
+       "folder": "Food",
+       "bytes": 2505,
+       "about": "Carrot, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Cheese.png",
+       "name": "Cheese",
+       "folder": "Food",
+       "bytes": 3033,
+       "about": "Cheese, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Cherry.png",
+       "name": "Cherry",
+       "folder": "Food",
+       "bytes": 2522,
+       "about": "Cherry, 32 × 40.",
+       "size": [
+        32,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Coffee.png",
+       "name": "Coffee",
+       "folder": "Food",
+       "bytes": 3496,
+       "about": "Coffee, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Corn.png",
+       "name": "Corn",
+       "folder": "Food",
+       "bytes": 3413,
+       "about": "Corn, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Cupcake.png",
+       "name": "Cupcake",
+       "folder": "Food",
+       "bytes": 3020,
+       "about": "Cupcake, 32 × 40.",
+       "size": [
+        32,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Grapes.png",
+       "name": "Grapes",
+       "folder": "Food",
+       "bytes": 3317,
+       "about": "Grapes, 36 × 40.",
+       "size": [
+        36,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Lemon.png",
+       "name": "Lemon",
+       "folder": "Food",
+       "bytes": 3005,
+       "about": "Lemon, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Lime.png",
+       "name": "Lime",
+       "folder": "Food",
+       "bytes": 3443,
+       "about": "Lime, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Mushroom.png",
+       "name": "Mushroom",
+       "folder": "Food",
+       "bytes": 3438,
+       "about": "Mushroom, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Orange.png",
+       "name": "Orange",
+       "folder": "Food",
+       "bytes": 3287,
+       "about": "Orange, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Peach.png",
+       "name": "Peach",
+       "folder": "Food",
+       "bytes": 3395,
+       "about": "Peach, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Pear.png",
+       "name": "Pear",
+       "folder": "Food",
+       "bytes": 2652,
+       "about": "Pear, 32 × 40.",
+       "size": [
+        32,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Pineapple.png",
+       "name": "Pineapple",
+       "folder": "Food",
+       "bytes": 2909,
+       "about": "Pineapple, 28 × 40.",
+       "size": [
+        28,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Pizza.png",
+       "name": "Pizza",
+       "folder": "Food",
+       "bytes": 3795,
+       "about": "Pizza, 40 × 36.",
+       "size": [
+        40,
+        36
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Pumpkin.png",
+       "name": "Pumpkin",
+       "folder": "Food",
+       "bytes": 3851,
+       "about": "Pumpkin, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Strawberry.png",
+       "name": "Strawberry",
+       "folder": "Food",
+       "bytes": 3193,
+       "about": "Strawberry, 36 × 40.",
+       "size": [
+        36,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Sushi.png",
+       "name": "Sushi",
+       "folder": "Food",
+       "bytes": 3286,
+       "about": "Sushi, 40 × 36.",
+       "size": [
+        40,
+        36
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Tomato.png",
+       "name": "Tomato",
+       "folder": "Food",
+       "bytes": 3572,
+       "about": "Tomato, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Food/Watermelon.png",
+       "name": "Watermelon",
+       "folder": "Food",
+       "bytes": 3881,
+       "about": "Watermelon, 40 × 40.",
+       "size": [
+        40,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Barrel.png",
+       "name": "Barrel",
+       "folder": "Interactive",
+       "bytes": 7610,
+       "about": "Barrel, 52 × 64.",
+       "size": [
+        52,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Button Green.png",
+       "name": "Button Green",
+       "folder": "Interactive",
+       "bytes": 7243,
+       "about": "Button Green, 64 × 52.",
+       "size": [
+        64,
+        52
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Button Red.png",
+       "name": "Button Red",
+       "folder": "Interactive",
+       "bytes": 7155,
+       "about": "Button Red, 64 × 52.",
+       "size": [
+        64,
+        52
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Cage.png",
+       "name": "Cage",
+       "folder": "Interactive",
+       "bytes": 8564,
+       "about": "Cage, 56 × 64.",
+       "size": [
+        56,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Campfire.png",
+       "name": "Campfire",
+       "folder": "Interactive",
+       "bytes": 7208,
+       "about": "Campfire, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Crate.png",
+       "name": "Crate",
+       "folder": "Interactive",
+       "bytes": 8984,
+       "about": "Crate, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Explosive Barrel.png",
+       "name": "Explosive Barrel",
+       "folder": "Interactive",
+       "bytes": 7486,
+       "about": "Explosive Barrel, 52 × 64.",
+       "size": [
+        52,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Fence.png",
+       "name": "Fence",
+       "folder": "Interactive",
+       "bytes": 7603,
+       "about": "Fence, 64 × 52.",
+       "size": [
+        64,
+        52
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Gate.png",
+       "name": "Gate",
+       "folder": "Interactive",
+       "bytes": 9895,
+       "about": "Gate, 64 × 56.",
+       "size": [
+        64,
+        56
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Golden Chest.png",
+       "name": "Golden Chest",
+       "folder": "Interactive",
+       "bytes": 9119,
+       "about": "Golden Chest, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Lever.png",
+       "name": "Lever",
+       "folder": "Interactive",
+       "bytes": 5527,
+       "about": "Lever, 52 × 64.",
+       "size": [
+        52,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Lock.png",
+       "name": "Lock",
+       "folder": "Interactive",
+       "bytes": 7365,
+       "about": "Lock, 52 × 64.",
+       "size": [
+        52,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Mailbox.png",
+       "name": "Mailbox",
+       "folder": "Interactive",
+       "bytes": 5782,
+       "about": "Mailbox, 44 × 64.",
+       "size": [
+        44,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Metal Crate.png",
+       "name": "Metal Crate",
+       "folder": "Interactive",
+       "bytes": 9338,
+       "about": "Metal Crate, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Portal Blue.png",
+       "name": "Portal Blue",
+       "folder": "Interactive",
+       "bytes": 9676,
+       "about": "Portal Blue, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Portal Purple.png",
+       "name": "Portal Purple",
+       "folder": "Interactive",
+       "bytes": 9797,
+       "about": "Portal Purple, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Pressure Plate.png",
+       "name": "Pressure Plate",
+       "folder": "Interactive",
+       "bytes": 6536,
+       "about": "Pressure Plate, 64 × 44.",
+       "size": [
+        64,
+        44
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Signpost.png",
+       "name": "Signpost",
+       "folder": "Interactive",
+       "bytes": 5541,
+       "about": "Signpost, 48 × 64.",
+       "size": [
+        48,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Spring.png",
+       "name": "Spring",
+       "folder": "Interactive",
+       "bytes": 8165,
+       "about": "Spring, 48 × 64.",
+       "size": [
+        48,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Teleporter.png",
+       "name": "Teleporter",
+       "folder": "Interactive",
+       "bytes": 7313,
+       "about": "Teleporter, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Torch.png",
+       "name": "Torch",
+       "folder": "Interactive",
+       "bytes": 3737,
+       "about": "Torch, 32 × 64.",
+       "size": [
+        32,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Urn.png",
+       "name": "Urn",
+       "folder": "Interactive",
+       "bytes": 6625,
+       "about": "Urn, 48 × 64.",
+       "size": [
+        48,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Vase.png",
+       "name": "Vase",
+       "folder": "Interactive",
+       "bytes": 6540,
+       "about": "Vase, 44 × 64.",
+       "size": [
+        44,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Warning Sign.png",
+       "name": "Warning Sign",
+       "folder": "Interactive",
+       "bytes": 5064,
+       "about": "Warning Sign, 40 × 64.",
+       "size": [
+        40,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Interactive/Wooden Chest.png",
+       "name": "Wooden Chest",
+       "folder": "Interactive",
+       "bytes": 8382,
+       "about": "Wooden Chest, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Autumn Tree.png",
+       "name": "Autumn Tree",
+       "folder": "Nature",
+       "bytes": 19376,
+       "about": "Autumn Tree, 96 × 96.",
+       "size": [
+        96,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Bamboo.png",
+       "name": "Bamboo",
+       "folder": "Nature",
+       "bytes": 8028,
+       "about": "Bamboo, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Berry Bush.png",
+       "name": "Berry Bush",
+       "folder": "Nature",
+       "bytes": 8704,
+       "about": "Berry Bush, 64 × 52.",
+       "size": [
+        64,
+        52
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Birch Tree.png",
+       "name": "Birch Tree",
+       "folder": "Nature",
+       "bytes": 15328,
+       "about": "Birch Tree, 80 × 96.",
+       "size": [
+        80,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Boulder.png",
+       "name": "Boulder",
+       "folder": "Nature",
+       "bytes": 8383,
+       "about": "Boulder, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Bush.png",
+       "name": "Bush",
+       "folder": "Nature",
+       "bytes": 7819,
+       "about": "Bush, 64 × 52.",
+       "size": [
+        64,
+        52
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Cactus.png",
+       "name": "Cactus",
+       "folder": "Nature",
+       "bytes": 6638,
+       "about": "Cactus, 56 × 64.",
+       "size": [
+        56,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Cherry Tree.png",
+       "name": "Cherry Tree",
+       "folder": "Nature",
+       "bytes": 18362,
+       "about": "Cherry Tree, 96 × 92.",
+       "size": [
+        96,
+        92
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Coral.png",
+       "name": "Coral",
+       "folder": "Nature",
+       "bytes": 9067,
+       "about": "Coral, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Crystal Blue.png",
+       "name": "Crystal Blue",
+       "folder": "Nature",
+       "bytes": 7347,
+       "about": "Crystal Blue, 56 × 64.",
+       "size": [
+        56,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Crystal Green.png",
+       "name": "Crystal Green",
+       "folder": "Nature",
+       "bytes": 7192,
+       "about": "Crystal Green, 56 × 64.",
+       "size": [
+        56,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Crystal Purple.png",
+       "name": "Crystal Purple",
+       "folder": "Nature",
+       "bytes": 7934,
+       "about": "Crystal Purple, 52 × 64.",
+       "size": [
+        52,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Dead Tree.png",
+       "name": "Dead Tree",
+       "folder": "Nature",
+       "bytes": 15059,
+       "about": "Dead Tree, 92 × 96.",
+       "size": [
+        92,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Fallen Branch.png",
+       "name": "Fallen Branch",
+       "folder": "Nature",
+       "bytes": 4839,
+       "about": "Fallen Branch, 64 × 56.",
+       "size": [
+        64,
+        56
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Fern.png",
+       "name": "Fern",
+       "folder": "Nature",
+       "bytes": 8710,
+       "about": "Fern, 64 × 56.",
+       "size": [
+        64,
+        56
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Flower Blue.png",
+       "name": "Flower Blue",
+       "folder": "Nature",
+       "bytes": 9444,
+       "about": "Flower Blue, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Flower Red.png",
+       "name": "Flower Red",
+       "folder": "Nature",
+       "bytes": 8428,
+       "about": "Flower Red, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Flower Yellow.png",
+       "name": "Flower Yellow",
+       "folder": "Nature",
+       "bytes": 8600,
+       "about": "Flower Yellow, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Grass.png",
+       "name": "Grass",
+       "folder": "Nature",
+       "bytes": 8665,
+       "about": "Grass, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Jungle Tree.png",
+       "name": "Jungle Tree",
+       "folder": "Nature",
+       "bytes": 22711,
+       "about": "Jungle Tree, 96 × 96.",
+       "size": [
+        96,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Lavender.png",
+       "name": "Lavender",
+       "folder": "Nature",
+       "bytes": 7247,
+       "about": "Lavender, 52 × 64.",
+       "size": [
+        52,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Leaf.png",
+       "name": "Leaf",
+       "folder": "Nature",
+       "bytes": 7686,
+       "about": "Leaf, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Lily Pad.png",
+       "name": "Lily Pad",
+       "folder": "Nature",
+       "bytes": 7486,
+       "about": "Lily Pad, 64 × 52.",
+       "size": [
+        64,
+        52
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Lily.png",
+       "name": "Lily",
+       "folder": "Nature",
+       "bytes": 8427,
+       "about": "Lily, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Log.png",
+       "name": "Log",
+       "folder": "Nature",
+       "bytes": 6650,
+       "about": "Log, 64 × 52.",
+       "size": [
+        64,
+        52
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Mossy Rock.png",
+       "name": "Mossy Rock",
+       "folder": "Nature",
+       "bytes": 8053,
+       "about": "Mossy Rock, 64 × 52.",
+       "size": [
+        64,
+        52
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Mushroom Blue.png",
+       "name": "Mushroom Blue",
+       "folder": "Nature",
+       "bytes": 8360,
+       "about": "Mushroom Blue, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Mushroom Brown.png",
+       "name": "Mushroom Brown",
+       "folder": "Nature",
+       "bytes": 8239,
+       "about": "Mushroom Brown, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Mushroom Red.png",
+       "name": "Mushroom Red",
+       "folder": "Nature",
+       "bytes": 7574,
+       "about": "Mushroom Red, 56 × 64.",
+       "size": [
+        56,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Oak Tree.png",
+       "name": "Oak Tree",
+       "folder": "Nature",
+       "bytes": 19839,
+       "about": "Oak Tree, 96 × 96.",
+       "size": [
+        96,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Palm Tree.png",
+       "name": "Palm Tree",
+       "folder": "Nature",
+       "bytes": 14243,
+       "about": "Palm Tree, 88 × 96.",
+       "size": [
+        88,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Pine Tree.png",
+       "name": "Pine Tree",
+       "folder": "Nature",
+       "bytes": 14273,
+       "about": "Pine Tree, 76 × 96.",
+       "size": [
+        76,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Reeds.png",
+       "name": "Reeds",
+       "folder": "Nature",
+       "bytes": 9341,
+       "about": "Reeds, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Rock.png",
+       "name": "Rock",
+       "folder": "Nature",
+       "bytes": 7607,
+       "about": "Rock, 64 × 56.",
+       "size": [
+        64,
+        56
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Snowy Tree.png",
+       "name": "Snowy Tree",
+       "folder": "Nature",
+       "bytes": 16309,
+       "about": "Snowy Tree, 84 × 96.",
+       "size": [
+        84,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Stump.png",
+       "name": "Stump",
+       "folder": "Nature",
+       "bytes": 7118,
+       "about": "Stump, 64 × 52.",
+       "size": [
+        64,
+        52
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Succulent.png",
+       "name": "Succulent",
+       "folder": "Nature",
+       "bytes": 7690,
+       "about": "Succulent, 64 × 56.",
+       "size": [
+        64,
+        56
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Sunflower.png",
+       "name": "Sunflower",
+       "folder": "Nature",
+       "bytes": 8212,
+       "about": "Sunflower, 52 × 64.",
+       "size": [
+        52,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Tulip.png",
+       "name": "Tulip",
+       "folder": "Nature",
+       "bytes": 5557,
+       "about": "Tulip, 48 × 64.",
+       "size": [
+        48,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Nature/Willow Tree.png",
+       "name": "Willow Tree",
+       "folder": "Nature",
+       "bytes": 22325,
+       "about": "Willow Tree, 96 × 96.",
+       "size": [
+        96,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Alien Egg.png",
+       "name": "Alien Egg",
+       "folder": "Space and Sci-Fi",
+       "bytes": 8112,
+       "about": "Alien Egg, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Asteroid.png",
+       "name": "Asteroid",
+       "folder": "Space and Sci-Fi",
+       "bytes": 7925,
+       "about": "Asteroid, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Circuit Board.png",
+       "name": "Circuit Board",
+       "folder": "Space and Sci-Fi",
+       "bytes": 7066,
+       "about": "Circuit Board, 64 × 52.",
+       "size": [
+        64,
+        52
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Comet Core.png",
+       "name": "Comet Core",
+       "folder": "Space and Sci-Fi",
+       "bytes": 6555,
+       "about": "Comet Core, 64 × 60.",
+       "size": [
+        64,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Computer.png",
+       "name": "Computer",
+       "folder": "Space and Sci-Fi",
+       "bytes": 7323,
+       "about": "Computer, 64 × 56.",
+       "size": [
+        64,
+        56
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Cryopod.png",
+       "name": "Cryopod",
+       "folder": "Space and Sci-Fi",
+       "bytes": 9472,
+       "about": "Cryopod, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Escape Pod.png",
+       "name": "Escape Pod",
+       "folder": "Space and Sci-Fi",
+       "bytes": 9026,
+       "about": "Escape Pod, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Fuel Cell.png",
+       "name": "Fuel Cell",
+       "folder": "Space and Sci-Fi",
+       "bytes": 6647,
+       "about": "Fuel Cell, 40 × 64.",
+       "size": [
+        40,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Laser Turret.png",
+       "name": "Laser Turret",
+       "folder": "Space and Sci-Fi",
+       "bytes": 8468,
+       "about": "Laser Turret, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Moon.png",
+       "name": "Moon",
+       "folder": "Space and Sci-Fi",
+       "bytes": 9244,
+       "about": "Moon, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Planet Earth.png",
+       "name": "Planet Earth",
+       "folder": "Space and Sci-Fi",
+       "bytes": 9530,
+       "about": "Planet Earth, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Planet Gas.png",
+       "name": "Planet Gas",
+       "folder": "Space and Sci-Fi",
+       "bytes": 8938,
+       "about": "Planet Gas, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Planet Ice.png",
+       "name": "Planet Ice",
+       "folder": "Space and Sci-Fi",
+       "bytes": 8951,
+       "about": "Planet Ice, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Planet Mars.png",
+       "name": "Planet Mars",
+       "folder": "Space and Sci-Fi",
+       "bytes": 8389,
+       "about": "Planet Mars, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Planet Ring.png",
+       "name": "Planet Ring",
+       "folder": "Space and Sci-Fi",
+       "bytes": 10388,
+       "about": "Planet Ring, 96 × 60.",
+       "size": [
+        96,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Power Core.png",
+       "name": "Power Core",
+       "folder": "Space and Sci-Fi",
+       "bytes": 8812,
+       "about": "Power Core, 56 × 64.",
+       "size": [
+        56,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Radar Dish.png",
+       "name": "Radar Dish",
+       "folder": "Space and Sci-Fi",
+       "bytes": 8044,
+       "about": "Radar Dish, 56 × 64.",
+       "size": [
+        56,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Reactor.png",
+       "name": "Reactor",
+       "folder": "Space and Sci-Fi",
+       "bytes": 9656,
+       "about": "Reactor, 64 × 64.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Robot Arm.png",
+       "name": "Robot Arm",
+       "folder": "Space and Sci-Fi",
+       "bytes": 8248,
+       "about": "Robot Arm, 60 × 64.",
+       "size": [
+        60,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Satellite.png",
+       "name": "Satellite",
+       "folder": "Space and Sci-Fi",
+       "bytes": 5250,
+       "about": "Satellite, 64 × 48.",
+       "size": [
+        64,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Server.png",
+       "name": "Server",
+       "folder": "Space and Sci-Fi",
+       "bytes": 6160,
+       "about": "Server, 44 × 64.",
+       "size": [
+        44,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Space Station.png",
+       "name": "Space Station",
+       "folder": "Space and Sci-Fi",
+       "bytes": 15417,
+       "about": "Space Station, 96 × 84.",
+       "size": [
+        96,
+        84
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Spacecraft.png",
+       "name": "Spacecraft",
+       "folder": "Space and Sci-Fi",
+       "bytes": 5678,
+       "about": "Spacecraft, 64 × 48.",
+       "size": [
+        64,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/Terminal.png",
+       "name": "Terminal",
+       "folder": "Space and Sci-Fi",
+       "bytes": 7057,
+       "about": "Terminal, 44 × 64.",
+       "size": [
+        44,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Space and Sci-Fi/UFO.png",
+       "name": "UFO",
+       "folder": "Space and Sci-Fi",
+       "bytes": 4158,
+       "about": "UFO, 64 × 32.",
+       "size": [
+        64,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Beach Tile.png",
+       "name": "Beach Tile",
+       "folder": "Terrain",
+       "bytes": 10778,
+       "about": "Beach Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side (top edge, for the surface row).",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Brick Tile.png",
+       "name": "Brick Tile",
+       "folder": "Terrain",
+       "bytes": 10452,
+       "about": "Brick Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Cobblestone Tile.png",
+       "name": "Cobblestone Tile",
+       "folder": "Terrain",
+       "bytes": 11184,
+       "about": "Cobblestone Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Conveyor.png",
+       "name": "Conveyor",
+       "folder": "Terrain",
+       "bytes": 4589,
+       "about": "Conveyor, 64 × 32.",
+       "size": [
+        64,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Cracked Tile.png",
+       "name": "Cracked Tile",
+       "folder": "Terrain",
+       "bytes": 10535,
+       "about": "Cracked Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Deep Water.png",
+       "name": "Deep Water",
+       "folder": "Terrain",
+       "bytes": 9005,
+       "about": "Deep Water, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side (top edge, for the surface row).",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Desert Tile.png",
+       "name": "Desert Tile",
+       "folder": "Terrain",
+       "bytes": 10498,
+       "about": "Desert Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Dirt Tile.png",
+       "name": "Dirt Tile",
+       "folder": "Terrain",
+       "bytes": 10884,
+       "about": "Dirt Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Floating Island.png",
+       "name": "Floating Island",
+       "folder": "Terrain",
+       "bytes": 7057,
+       "about": "Floating Island, 64 × 52.",
+       "size": [
+        64,
+        52
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Forest Tile.png",
+       "name": "Forest Tile",
+       "folder": "Terrain",
+       "bytes": 11472,
+       "about": "Forest Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Grass Tile.png",
+       "name": "Grass Tile",
+       "folder": "Terrain",
+       "bytes": 11602,
+       "about": "Grass Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side (top edge, for the surface row).",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Gravel Tile.png",
+       "name": "Gravel Tile",
+       "folder": "Terrain",
+       "bytes": 12465,
+       "about": "Gravel Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Ice Tile.png",
+       "name": "Ice Tile",
+       "folder": "Terrain",
+       "bytes": 10605,
+       "about": "Ice Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Ladder.png",
+       "name": "Ladder",
+       "folder": "Terrain",
+       "bytes": 4419,
+       "about": "Ladder, 36 × 64.",
+       "size": [
+        36,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Lava Tile.png",
+       "name": "Lava Tile",
+       "folder": "Terrain",
+       "bytes": 10669,
+       "about": "Lava Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Metal Tile.png",
+       "name": "Metal Tile",
+       "folder": "Terrain",
+       "bytes": 10134,
+       "about": "Metal Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Moss Tile.png",
+       "name": "Moss Tile",
+       "folder": "Terrain",
+       "bytes": 11321,
+       "about": "Moss Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Platform Grass.png",
+       "name": "Platform Grass",
+       "folder": "Terrain",
+       "bytes": 6132,
+       "about": "Platform Grass, 64 × 32. A 64 × 32 platform piece: it repeats seamlessly side to side.",
+       "size": [
+        64,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Platform Ice.png",
+       "name": "Platform Ice",
+       "folder": "Terrain",
+       "bytes": 5902,
+       "about": "Platform Ice, 64 × 32. A 64 × 32 platform piece: it repeats seamlessly side to side.",
+       "size": [
+        64,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Platform Lava.png",
+       "name": "Platform Lava",
+       "folder": "Terrain",
+       "bytes": 5857,
+       "about": "Platform Lava, 64 × 32. A 64 × 32 platform piece: it repeats seamlessly side to side.",
+       "size": [
+        64,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Platform Metal.png",
+       "name": "Platform Metal",
+       "folder": "Terrain",
+       "bytes": 5654,
+       "about": "Platform Metal, 64 × 32. A 64 × 32 platform piece: it repeats seamlessly side to side.",
+       "size": [
+        64,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Platform Stone.png",
+       "name": "Platform Stone",
+       "folder": "Terrain",
+       "bytes": 5814,
+       "about": "Platform Stone, 64 × 32. A 64 × 32 platform piece: it repeats seamlessly side to side.",
+       "size": [
+        64,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Platform Wood.png",
+       "name": "Platform Wood",
+       "folder": "Terrain",
+       "bytes": 4544,
+       "about": "Platform Wood, 64 × 32. A 64 × 32 platform piece: it repeats seamlessly side to side.",
+       "size": [
+        64,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Rope.png",
+       "name": "Rope",
+       "folder": "Terrain",
+       "bytes": 1916,
+       "about": "Rope, 16 × 64.",
+       "size": [
+        16,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Sand Tile.png",
+       "name": "Sand Tile",
+       "folder": "Terrain",
+       "bytes": 10293,
+       "about": "Sand Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Shallow Water.png",
+       "name": "Shallow Water",
+       "folder": "Terrain",
+       "bytes": 10771,
+       "about": "Shallow Water, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side (top edge, for the surface row).",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Slope Grass.png",
+       "name": "Slope Grass",
+       "folder": "Terrain",
+       "bytes": 8398,
+       "about": "Slope Grass, 64 × 64. Fits the 64 × 64 tile grid.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Slope Stone.png",
+       "name": "Slope Stone",
+       "folder": "Terrain",
+       "bytes": 8733,
+       "about": "Slope Stone, 64 × 64. Fits the 64 × 64 tile grid.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Snow Tile.png",
+       "name": "Snow Tile",
+       "folder": "Terrain",
+       "bytes": 11474,
+       "about": "Snow Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side (top edge, for the surface row).",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Spike Tile.png",
+       "name": "Spike Tile",
+       "folder": "Terrain",
+       "bytes": 9518,
+       "about": "Spike Tile, 64 × 64. Fits the 64 × 64 tile grid.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Stepping Stone.png",
+       "name": "Stepping Stone",
+       "folder": "Terrain",
+       "bytes": 11265,
+       "about": "Stepping Stone, 64 × 64. Fits the 64 × 64 tile grid.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Stone Tile.png",
+       "name": "Stone Tile",
+       "folder": "Terrain",
+       "bytes": 11077,
+       "about": "Stone Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Swamp Tile.png",
+       "name": "Swamp Tile",
+       "folder": "Terrain",
+       "bytes": 10383,
+       "about": "Swamp Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side (top edge, for the surface row).",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Water Tile.png",
+       "name": "Water Tile",
+       "folder": "Terrain",
+       "bytes": 8922,
+       "about": "Water Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side (top edge, for the surface row).",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Terrain/Wood Tile.png",
+       "name": "Wood Tile",
+       "folder": "Terrain",
+       "bytes": 9333,
+       "about": "Wood Tile, 64 × 64. A 64 × 64 tile: it repeats seamlessly side to side and up and down.",
+       "size": [
+        64,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/Arrow Down.png",
+       "name": "Arrow Down",
+       "folder": "UI",
+       "bytes": 1778,
+       "about": "Arrow Down, 28 × 32.",
+       "size": [
+        28,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/Arrow Left.png",
+       "name": "Arrow Left",
+       "folder": "UI",
+       "bytes": 1715,
+       "about": "Arrow Left, 32 × 28.",
+       "size": [
+        32,
+        28
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/Arrow Right.png",
+       "name": "Arrow Right",
+       "folder": "UI",
+       "bytes": 1738,
+       "about": "Arrow Right, 32 × 28.",
+       "size": [
+        32,
+        28
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/Arrow Up.png",
+       "name": "Arrow Up",
+       "folder": "UI",
+       "bytes": 1819,
+       "about": "Arrow Up, 28 × 32.",
+       "size": [
+        28,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/Badge.png",
+       "name": "Badge",
+       "folder": "UI",
+       "bytes": 2222,
+       "about": "Badge, 28 × 32.",
+       "size": [
+        28,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/Checkmark.png",
+       "name": "Checkmark",
+       "folder": "UI",
+       "bytes": 2566,
+       "about": "Checkmark, 32 × 32.",
+       "size": [
+        32,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/Crosshair.png",
+       "name": "Crosshair",
+       "folder": "UI",
+       "bytes": 2059,
+       "about": "Crosshair, 32 × 32.",
+       "size": [
+        32,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/Cursor.png",
+       "name": "Cursor",
+       "folder": "UI",
+       "bytes": 1704,
+       "about": "Cursor, 24 × 32.",
+       "size": [
+        24,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/Exclamation.png",
+       "name": "Exclamation",
+       "folder": "UI",
+       "bytes": 2361,
+       "about": "Exclamation, 32 × 32.",
+       "size": [
+        32,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/Hand Pointer.png",
+       "name": "Hand Pointer",
+       "folder": "UI",
+       "bytes": 1894,
+       "about": "Hand Pointer, 28 × 32.",
+       "size": [
+        28,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/Health Cross.png",
+       "name": "Health Cross",
+       "folder": "UI",
+       "bytes": 2330,
+       "about": "Health Cross, 32 × 32.",
+       "size": [
+        32,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/Heart Empty.png",
+       "name": "Heart Empty",
+       "folder": "UI",
+       "bytes": 2275,
+       "about": "Heart Empty, 32 × 32.",
+       "size": [
+        32,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/Heart Full.png",
+       "name": "Heart Full",
+       "folder": "UI",
+       "bytes": 2368,
+       "about": "Heart Full, 32 × 32.",
+       "size": [
+        32,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/Mana Empty.png",
+       "name": "Mana Empty",
+       "folder": "UI",
+       "bytes": 2039,
+       "about": "Mana Empty, 28 × 32.",
+       "size": [
+        28,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/Mana Full.png",
+       "name": "Mana Full",
+       "folder": "UI",
+       "bytes": 2081,
+       "about": "Mana Full, 28 × 32.",
+       "size": [
+        28,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/Pause.png",
+       "name": "Pause",
+       "folder": "UI",
+       "bytes": 2370,
+       "about": "Pause, 32 × 32.",
+       "size": [
+        32,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/Play.png",
+       "name": "Play",
+       "folder": "UI",
+       "bytes": 2644,
+       "about": "Play, 32 × 32.",
+       "size": [
+        32,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/Question Mark.png",
+       "name": "Question Mark",
+       "folder": "UI",
+       "bytes": 2504,
+       "about": "Question Mark, 32 × 32.",
+       "size": [
+        32,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/Stop.png",
+       "name": "Stop",
+       "folder": "UI",
+       "bytes": 2392,
+       "about": "Stop, 32 × 32.",
+       "size": [
+        32,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/UI/X Mark.png",
+       "name": "X Mark",
+       "folder": "UI",
+       "bytes": 2323,
+       "about": "X Mark, 32 × 32.",
+       "size": [
+        32,
+        32
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Airplane.png",
+       "name": "Airplane",
+       "folder": "Vehicles",
+       "bytes": 11277,
+       "about": "Airplane, 96 × 64.",
+       "size": [
+        96,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Ambulance.png",
+       "name": "Ambulance",
+       "folder": "Vehicles",
+       "bytes": 14196,
+       "about": "Ambulance, 96 × 72.",
+       "size": [
+        96,
+        72
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Bicycle.png",
+       "name": "Bicycle",
+       "folder": "Vehicles",
+       "bytes": 16380,
+       "about": "Bicycle, 96 × 84.",
+       "size": [
+        96,
+        84
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Bulldozer.png",
+       "name": "Bulldozer",
+       "folder": "Vehicles",
+       "bytes": 14681,
+       "about": "Bulldozer, 96 × 76.",
+       "size": [
+        96,
+        76
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Bus.png",
+       "name": "Bus",
+       "folder": "Vehicles",
+       "bytes": 12163,
+       "about": "Bus, 96 × 56.",
+       "size": [
+        96,
+        56
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Car.png",
+       "name": "Car",
+       "folder": "Vehicles",
+       "bytes": 11947,
+       "about": "Car, 96 × 60.",
+       "size": [
+        96,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Fire Truck.png",
+       "name": "Fire Truck",
+       "folder": "Vehicles",
+       "bytes": 15455,
+       "about": "Fire Truck, 96 × 72.",
+       "size": [
+        96,
+        72
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Fishing Boat.png",
+       "name": "Fishing Boat",
+       "folder": "Vehicles",
+       "bytes": 14235,
+       "about": "Fishing Boat, 96 × 84.",
+       "size": [
+        96,
+        84
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Helicopter.png",
+       "name": "Helicopter",
+       "folder": "Vehicles",
+       "bytes": 11328,
+       "about": "Helicopter, 96 × 64.",
+       "size": [
+        96,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Motorcycle.png",
+       "name": "Motorcycle",
+       "folder": "Vehicles",
+       "bytes": 16600,
+       "about": "Motorcycle, 96 × 88.",
+       "size": [
+        96,
+        88
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Pickup.png",
+       "name": "Pickup",
+       "folder": "Vehicles",
+       "bytes": 11761,
+       "about": "Pickup, 96 × 60.",
+       "size": [
+        96,
+        60
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Police Car.png",
+       "name": "Police Car",
+       "folder": "Vehicles",
+       "bytes": 12189,
+       "about": "Police Car, 96 × 64.",
+       "size": [
+        96,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Rocket.png",
+       "name": "Rocket",
+       "folder": "Vehicles",
+       "bytes": 5521,
+       "about": "Rocket, 32 × 96.",
+       "size": [
+        32,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Sailboat.png",
+       "name": "Sailboat",
+       "folder": "Vehicles",
+       "bytes": 12853,
+       "about": "Sailboat, 88 × 96.",
+       "size": [
+        88,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Scooter.png",
+       "name": "Scooter",
+       "folder": "Vehicles",
+       "bytes": 17185,
+       "about": "Scooter, 96 × 96.",
+       "size": [
+        96,
+        96
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Submarine.png",
+       "name": "Submarine",
+       "folder": "Vehicles",
+       "bytes": 9684,
+       "about": "Submarine, 96 × 84.",
+       "size": [
+        96,
+        84
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Tank.png",
+       "name": "Tank",
+       "folder": "Vehicles",
+       "bytes": 14287,
+       "about": "Tank, 96 × 84.",
+       "size": [
+        96,
+        84
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Taxi.png",
+       "name": "Taxi",
+       "folder": "Vehicles",
+       "bytes": 12094,
+       "about": "Taxi, 96 × 64.",
+       "size": [
+        96,
+        64
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Tractor.png",
+       "name": "Tractor",
+       "folder": "Vehicles",
+       "bytes": 16574,
+       "about": "Tractor, 96 × 88.",
+       "size": [
+        96,
+        88
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Vehicles/Van.png",
+       "name": "Van",
+       "folder": "Vehicles",
+       "bytes": 13235,
+       "about": "Van, 96 × 68.",
+       "size": [
+        96,
+        68
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Axe.png",
+       "name": "Axe",
+       "folder": "Weapons and Tools",
+       "bytes": 2833,
+       "about": "Axe, 44 × 48.",
+       "size": [
+        44,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Battleaxe.png",
+       "name": "Battleaxe",
+       "folder": "Weapons and Tools",
+       "bytes": 3318,
+       "about": "Battleaxe, 40 × 48.",
+       "size": [
+        40,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Boomerang.png",
+       "name": "Boomerang",
+       "folder": "Weapons and Tools",
+       "bytes": 3716,
+       "about": "Boomerang, 48 × 44.",
+       "size": [
+        48,
+        44
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Bow.png",
+       "name": "Bow",
+       "folder": "Weapons and Tools",
+       "bytes": 2327,
+       "about": "Bow, 44 × 48.",
+       "size": [
+        44,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Broadsword.png",
+       "name": "Broadsword",
+       "folder": "Weapons and Tools",
+       "bytes": 2691,
+       "about": "Broadsword, 48 × 48.",
+       "size": [
+        48,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Crossbow.png",
+       "name": "Crossbow",
+       "folder": "Weapons and Tools",
+       "bytes": 3859,
+       "about": "Crossbow, 48 × 44.",
+       "size": [
+        48,
+        44
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Curved Sword.png",
+       "name": "Curved Sword",
+       "folder": "Weapons and Tools",
+       "bytes": 2608,
+       "about": "Curved Sword, 48 × 48.",
+       "size": [
+        48,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Dagger.png",
+       "name": "Dagger",
+       "folder": "Weapons and Tools",
+       "bytes": 2474,
+       "about": "Dagger, 44 × 48.",
+       "size": [
+        44,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Fishing Rod.png",
+       "name": "Fishing Rod",
+       "folder": "Weapons and Tools",
+       "bytes": 2775,
+       "about": "Fishing Rod, 48 × 48.",
+       "size": [
+        48,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Flashlight.png",
+       "name": "Flashlight",
+       "folder": "Weapons and Tools",
+       "bytes": 4074,
+       "about": "Flashlight, 48 × 40.",
+       "size": [
+        48,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Hammer.png",
+       "name": "Hammer",
+       "folder": "Weapons and Tools",
+       "bytes": 2935,
+       "about": "Hammer, 40 × 48.",
+       "size": [
+        40,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Lantern.png",
+       "name": "Lantern",
+       "folder": "Weapons and Tools",
+       "bytes": 4335,
+       "about": "Lantern, 36 × 48.",
+       "size": [
+        36,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Mace.png",
+       "name": "Mace",
+       "folder": "Weapons and Tools",
+       "bytes": 2458,
+       "about": "Mace, 44 × 48.",
+       "size": [
+        44,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Magic Energy Orb.png",
+       "name": "Magic Energy Orb",
+       "folder": "Weapons and Tools",
+       "bytes": 5093,
+       "about": "Magic Energy Orb, 48 × 48.",
+       "size": [
+        48,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Pickaxe.png",
+       "name": "Pickaxe",
+       "folder": "Weapons and Tools",
+       "bytes": 2920,
+       "about": "Pickaxe, 44 × 48.",
+       "size": [
+        44,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Plasma Tool.png",
+       "name": "Plasma Tool",
+       "folder": "Weapons and Tools",
+       "bytes": 5205,
+       "about": "Plasma Tool, 48 × 48.",
+       "size": [
+        48,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Rake.png",
+       "name": "Rake",
+       "folder": "Weapons and Tools",
+       "bytes": 2384,
+       "about": "Rake, 44 × 48.",
+       "size": [
+        44,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Round Shield.png",
+       "name": "Round Shield",
+       "folder": "Weapons and Tools",
+       "bytes": 5641,
+       "about": "Round Shield, 48 × 48.",
+       "size": [
+        48,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Saw.png",
+       "name": "Saw",
+       "folder": "Weapons and Tools",
+       "bytes": 3067,
+       "about": "Saw, 48 × 40.",
+       "size": [
+        48,
+        40
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Sci Fi Ray Emitter.png",
+       "name": "Sci Fi Ray Emitter",
+       "folder": "Weapons and Tools",
+       "bytes": 4484,
+       "about": "Sci Fi Ray Emitter, 48 × 48.",
+       "size": [
+        48,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Sci Fi Scanner.png",
+       "name": "Sci Fi Scanner",
+       "folder": "Weapons and Tools",
+       "bytes": 4262,
+       "about": "Sci Fi Scanner, 48 × 44.",
+       "size": [
+        48,
+        44
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Scissors.png",
+       "name": "Scissors",
+       "folder": "Weapons and Tools",
+       "bytes": 2986,
+       "about": "Scissors, 48 × 48.",
+       "size": [
+        48,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Shield.png",
+       "name": "Shield",
+       "folder": "Weapons and Tools",
+       "bytes": 3777,
+       "about": "Shield, 36 × 48.",
+       "size": [
+        36,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Shovel.png",
+       "name": "Shovel",
+       "folder": "Weapons and Tools",
+       "bytes": 2643,
+       "about": "Shovel, 40 × 48.",
+       "size": [
+        40,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Spear.png",
+       "name": "Spear",
+       "folder": "Weapons and Tools",
+       "bytes": 1724,
+       "about": "Spear, 44 × 48.",
+       "size": [
+        44,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Staff.png",
+       "name": "Staff",
+       "folder": "Weapons and Tools",
+       "bytes": 2400,
+       "about": "Staff, 40 × 48.",
+       "size": [
+        40,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Sword.png",
+       "name": "Sword",
+       "folder": "Weapons and Tools",
+       "bytes": 2278,
+       "about": "Sword, 48 × 48.",
+       "size": [
+        48,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Trident.png",
+       "name": "Trident",
+       "folder": "Weapons and Tools",
+       "bytes": 1871,
+       "about": "Trident, 44 × 48.",
+       "size": [
+        44,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Wand.png",
+       "name": "Wand",
+       "folder": "Weapons and Tools",
+       "bytes": 1782,
+       "about": "Wand, 36 × 48.",
+       "size": [
+        36,
+        48
+       ]
+      },
+      {
+       "path": "illustrated-sprites/Weapons and Tools/Wrench.png",
+       "name": "Wrench",
+       "folder": "Weapons and Tools",
+       "bytes": 2814,
+       "about": "Wrench, 44 × 48.",
+       "size": [
+        44,
+        48
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
